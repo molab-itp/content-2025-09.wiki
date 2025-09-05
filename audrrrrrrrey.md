@@ -1,0 +1,1 @@
+i like discord and notes
