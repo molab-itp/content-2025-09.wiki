@@ -4,4 +4,4 @@ Graham/aninaninnannin -- [week1 assignment documentation][week1 assignment docum
 
 Audrey ‐‐ Week 1 Homework: Learning Plan (https://github.com/audrrrrrrrey/molab-2025-09-audrrrrrrrey/tree/main/Week01)
 
-Lisa/[Lkxxxxin56](https://github.com/Lkxxxxin56) -- https://github.com/Lkxxxxin56/molab-2025-09-lizzzz/wiki/Week-01-%E2%80%90-Text-Art
+Lisa/[Lkxxxxin56](https://github.com/Lkxxxxin56) -- [Week01-Text Art](https://github.com/Lkxxxxin56/molab-2025-09-lizzzz/wiki/Week-01-%E2%80%90-Text-Art)
