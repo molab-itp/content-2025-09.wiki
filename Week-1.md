@@ -1,1 +1,0 @@
-Spent ~5 hours on the "100 days of Swift" video
