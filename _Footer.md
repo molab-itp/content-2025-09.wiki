@@ -2,4 +2,4 @@ Mai/maiigg -- [Homework Week01 - Four Seasons][molab-2025-09-maiigg/week01)](htt
 
 Graham/aninaninnannin -- [week1 assignment documentation][week1 assignment documentation](https://github.com/aninaninnannin/molab-2025-09-aninaninnannin/wiki/week1-assignment-documentation)
 
-Anna/AC -- [Homework Week01 Documentation][molab-2025-09-AC/week01)](https://github.com/annac777/molab-2025-09-AC/blob/main/week01)
+Anna/AC -- [Homework Week01 100 Days of Swift Documentation][molab-2025-09-AC/week01](https://github.com/annac777/molab-2025-09-AC/blob/main/week01)
