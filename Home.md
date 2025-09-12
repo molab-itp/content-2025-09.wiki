@@ -9,8 +9,6 @@ Welcome to the content-2025-09 wiki!
 
 - nickname -- [Title of homework](Link to your homework repo molab-2025-09-nickname/week02)
 
-# --
-
 ## Week 01 Homework
 
 - work on swift fundamentals
