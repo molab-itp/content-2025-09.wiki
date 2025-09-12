@@ -5,11 +5,13 @@ Favorite app: Notes app
 Part 1 — Learning Swift
 I decided to use the 100 days of swift tutorials
 Spent about 6 hours this week
+
 Day 1: I think having Java experience helps with grasping how swift works, certain concepts are very similar, finished day 1 with no issues
 Main concepts:
 - Cannot add ints and doubles together (type safety)
 - Once a variable is created, its type cannot be changed
 - Swift lets us use doubles and cgfloats interchangeably 
+
 Day 2: I was already familiar with the concepts of booleans so that part was easy but string interpolation was interesting. I was able to complete the checkpoint easily and without any issues or hints.
 Main concepts:
 - .toggle() interchanges true/false
