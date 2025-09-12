@@ -17,28 +17,33 @@ Main concepts:
 - .toggle() interchanges true/false
 - Strings can be concatenated with +
 - \(variable) allows you to insert variables into string — string interpolation
+
 Day 3: Still pretty smooth-sailing, messed up a little in the test for dictionaries, but I think I still grasped the concepts pretty quickly
 Main concepts:
 - [], Array<Type>(), or [Type]() to initialize array
 - Dictionaries have keys and values initialized as [key : value]
 - Sets will automatically remove duplicate values and won't remember the exact order used in the array
 - An enum is a set of named values we can create and use in our code
+
 Day 4: Also pretty simple, was able to complete the checkpoint without any issues and without using the hints.
 Main concepts:
 - Type annotations: let/var variableName: Type = _____
 - Type annotations are useful when trying to force a particular type
+
 Day 5: Switch statements and ternary operators were interesting concepts and more different from what I was familiar with, but still understandable and easy to learn.
 Main concepts: 
 - If statements
 - Check multiple conditions with && and ||
 - Switch statements can be more efficient and are exhaustive which leaves less room for errors
 - Ternary conditional operator: condition ? If true : else
+
 Day 6: Familiar with loops so these lessons were pretty quick to go through. The checkpoint was also not too hard to complete.
 Main concepts:
 - For-loop: for n in array { }
 - Looping over fixed range of numbers: for i in 1…x { }
 - When the loop variable doesn't matter, it can be replaced by an underscore
 - Skip loop iterations with continue, exit loop with break
+
 Day 7: Definitely harder than the previous days, I think being able to return multiple items from a function was a new concept, but I still got the hang of it quick enough
 Main concepts:
 - Functions: func functionName() { }
