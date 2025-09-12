@@ -1,8 +1,17 @@
 Welcome to the content-2025-09 wiki!
 
-## Week 01 Homework
+## Week 02 Homework
 
 - work on swift fundamentals
+- enter required links below
+- [details](https://github.com/molab-itp/content-2025-09/blob/main/weeks/01_intro.md#homework-week01)
+
+**Week 02 Homework Links**
+
+Welcome to the content-2025-09 wiki!
+
+## Week 02 Homework
+
 - enter required links below
 - [details](https://github.com/molab-itp/content-2025-09/blob/main/weeks/01_intro.md#homework-week01)
 
