@@ -1,1 +1,0 @@
-Sam Mao -- [Week-1 Learning](https://github.com/SamMao0125/molab-2025-09-nekohime/tree/main/Week-1/MyPlayground%20(hacking%20with%20swift%20demo).playground)
