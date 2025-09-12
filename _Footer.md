@@ -2,3 +2,4 @@ Mai/maiigg -- [Homework Week01 - Four Seasons][molab-2025-09-maiigg/week01)](htt
 
 Graham/aninaninnannin -- [week1 assignment documentation][week1 assignment documentation](https://github.com/aninaninnannin/molab-2025-09-aninaninnannin/wiki/week1-assignment-documentation)
 
+Audrey ‐‐ Week 1 Homework: Learning Plan (https://github.com/audrrrrrrrey/molab-2025-09-audrrrrrrrey/tree/main/Week01)
