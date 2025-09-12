@@ -10,6 +10,4 @@ Aleks/olesk4ndr -- [Week1_Sunset](https://github.com/oleks4ndr/molab-2025-09-ole
 
 Stella/stellacwx -- [Week01 Learning Swift](https://github.com/stellacwx/molab-2025-09-stellacwx/wiki/Week01-Learning-Swift)
 
-Anna/AC -- [100 Days of SwiftUI Documentation](https://github.com/annac777/molab-2025-09-AC/blob/main/week01-documentation) [Text Art](https://github.com/annac777/molab-2025-09-AC/blob/main/week01-textart)
-
 Sophia/Ss -- [Week1_stars](https://github.com/ys5164-sophia/molab-2025-09-Ss/tree/main/Week1)
