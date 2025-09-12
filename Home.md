@@ -9,3 +9,5 @@ Welcome to the content-2025-09 wiki!
 **Week 01 Homework Links**
 
 - Your Name/pseudonym -- [Title of homework](Link to your homework repo molab-2025-09-nickname/week01)
+- jht -- [week 1 playground](https://github.com/molab-itp/molab-2025-09-jht/tree/main/week01/MyPlayground.playground)
+
