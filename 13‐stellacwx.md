@@ -3,6 +3,7 @@ Favorite app: Notes app
 **Week01 Homework Documentation**
 
 Part 1 — Learning Swift
+
 I decided to use the 100 days of swift tutorials
 Spent about 6 hours this week
 
