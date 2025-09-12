@@ -10,6 +10,8 @@ Welcome to the content-2025-09 wiki!
 
 Welcome to the content-2025-09 wiki!
 
+- Your Name/pseudonym -- [Title of homework](Link to your homework repo molab-2025-09-nickname/week01)
+
 ## Week 02 Homework
 
 - enter required links below
