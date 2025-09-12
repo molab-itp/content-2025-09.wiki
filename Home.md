@@ -20,3 +20,4 @@ Welcome to the content-2025-09 wiki!
 - Sam Mao/NekoHime -- [Week 1 Learning](https://github.com/SamMao0125/molab-2025-09-nekohime/tree/main/Week-1/MyPlayground%20(hacking%20with%20swift%20demo).playground)
 - Brenda/ymy1806 -- [Week01](https://github.com/brendaayang/molab-2025-09-ymy1806/tree/main/Week%201/MyPlayground.playground)
 - Anna/wynner -- [Week 1](https://github.com/anna-wynn/molab-2025-09-wynner/tree/main/week%201/text_art_week_one.playground)
+- AnnaChen/AC -- [Week01-textArt](https://github.com/annac777/molab-2025-09-AC/tree/main/week01)
