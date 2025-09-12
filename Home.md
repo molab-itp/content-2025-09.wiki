@@ -18,3 +18,4 @@ Welcome to the content-2025-09 wiki!
 - Stella/stellacwx -- [Week01 Learning Swift](https://github.com/stellacwx/molab-2025-09-stellacwx/tree/main/Week01)
 - Crystal Zhang/CrystalZBY -- [W1-Text Art](https://github.com/CrystalZBY/MoLab-202509-CrystalZBY/tree/main/Week%201/W1-HW.playground)
 - Sam Mao/NekoHime -- [Week 1 Learning](https://github.com/SamMao0125/molab-2025-09-nekohime/tree/main/Week-1/MyPlayground%20(hacking%20with%20swift%20demo).playground)
+- Brenda/ymy1806 -- [Week01](https://github.com/brendaayang/molab-2025-09-ymy1806/tree/main/Week%201/MyPlayground.playground)
