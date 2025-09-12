@@ -17,5 +17,6 @@ Welcome to the content-2025-09 wiki!
 - Aleks/olesk4ndr -- [Week1_Sunset](https://github.com/oleks4ndr/molab-2025-09-oleks4ndr/tree/main/Week01)
 - Stella/stellacwx -- [Week01 Learning Swift](https://github.com/stellacwx/molab-2025-09-stellacwx/wiki/Week01-Learning-Swift)
 - Crystal Zhang/CrystalZBY -- [W1 HW Text Art](https://github.com/CrystalZBY/MoLab-202509-CrystalZBY/tree/main/Week%201/W1-HW.playground)
+- Sophia/Ss -- [Week1_stars](https://github.com/ys5164-sophia/molab-2025-09-Ss/tree/main/Week1)
 
 
