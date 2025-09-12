@@ -23,3 +23,4 @@ Welcome to the content-2025-09 wiki!
 - AnnaChen/AC -- [Week01-textArt](https://github.com/annac777/molab-2025-09-AC/tree/main/week01)
 - Sophia/Ss -- [Week1_stars](https://github.com/ys5164-sophia/molab-2025-09-Ss/tree/main/Week1)
 - Jenny Tan/jerry -- [Week01](https://github.com/jerryisjenny/molab-2025-09-jerry/tree/main/Week01)
+- Ruby Lee/rvbylee -- [Week 1 Playground](https://github.com/rvbylee/molab-2025-09-rvbylee/tree/main/Week%201)
