@@ -9,5 +9,3 @@ Lisa/[Lkxxxxin56](https://github.com/Lkxxxxin56) -- [Week01-Text Art](https://gi
 Aleks/olesk4ndr -- [Week1_Sunset](https://github.com/oleks4ndr/molab-2025-09-oleks4ndr/tree/main/Week01)
 
 Stella/stellacwx -- [Week01 Learning Swift](https://github.com/stellacwx/molab-2025-09-stellacwx/wiki/Week01-Learning-Swift)
-
-Sophia/Ss -- [Week1_stars](https://github.com/ys5164-sophia/molab-2025-09-Ss/tree/main/Week1)
