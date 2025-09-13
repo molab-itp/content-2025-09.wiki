@@ -5,6 +5,7 @@ Favorite app: Notes app
 Part 1 — Learning Swift
 
 I decided to use the 100 days of swift tutorials
+
 Spent about 6 hours this week
 
 Day 1: I think having Java experience helps with grasping how swift works, certain concepts are very similar, finished day 1 with no issues
