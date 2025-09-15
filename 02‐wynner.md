@@ -51,3 +51,13 @@ Day 3 Notes
 - Enumeration //allows swift to recognize true or false (kinda like booleans)
   1. faster safer for more complex code
   2. sed when there is a set amount of things like suits in a deck of cards or days in a week
+
+-----
+Day 4 Notes
+
+- Type annotations: let's us be more explicit about what data types we want
+   - var score: Double = 0
+   - String, Int, Double, Bool
+- If you wanted to create and EMPTY array of strings, you would need to know the type
+  - Var teams: [String] = [String]()
+- Type inference: to figure out what data we're storing
