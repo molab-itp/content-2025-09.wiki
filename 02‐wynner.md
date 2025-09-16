@@ -61,3 +61,16 @@ Day 4 Notes
 - If you wanted to create and EMPTY array of strings, you would need to know the type
   - Var teams: [String] = [String]()
 - Type inference: to figure out what data we're storing
+
+-----
+Day 5 Notes
+
+- == -> equal to
+- != -> not equal to 
+
+- isEmpty -> is also a function very direct to checking whether there is content or not
+- Else blocks
+- Else if blocks
+- && to combine 2 conditions together (logical operator: combines booleans to make a new boolean)
+- || -> or
+- && -> true if both subconditions are true. || -> true if either one is true
