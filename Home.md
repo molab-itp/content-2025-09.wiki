@@ -10,7 +10,7 @@ Welcome to the content-2025-09 wiki!
 - nickname -- [Title of homework](Link to your homework repo molab-2025-09-nickname/week02)
 - 01‐oleks4ndr -- [Title](your repo link)
 - 02‐wynner -- [Title](your repo link)
-- 03‐maiigg -- [Title](your repo link)
+- 03‐maiigg -- [week2HWHouse](https://github.com/maiigg/molab-2025-09-maiigg/blob/main/week2/weekTwoHWMai.playground/Contents.swift)
 - 04‐audrrrrrrrey -- [Title](your repo link)
 - 05‐rvbylee -- [Title](your repo link)
 - 06‐Lizzzz56 -- [Title](your repo link)
