@@ -1,5 +1,10 @@
 Welcome to the content-2025-09 wiki!
 
+## Week 03 Homework
+
+- enter required links below
+- [details](https://github.com/molab-itp/content-2025-09/blob/main/weeks/03_swiftui.md#homework-week03)
+
 ## Week 02 Homework
 
 - enter required links below
