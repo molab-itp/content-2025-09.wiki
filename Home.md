@@ -19,7 +19,7 @@ Welcome to the content-2025-09 wiki!
 - 09‐Ss -- [Title](your repo link)
 - 10‐jerry -- [Title](your repo link)
 - 11‐AC -- [Title](your repo link)
-- 12‐stellacwx -- [Title](your repo link)
+- 12‐stellacwx -- [Week02 Homework](https://github.com/stellacwx/molab-2025-09-stellacwx/tree/main/Week02)
 - 13‐ymy1806 -- [Title](your repo link)
 - 14‐CrystalZBY -- [Title](your repo link)
 
