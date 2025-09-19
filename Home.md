@@ -17,7 +17,7 @@ Welcome to the content-2025-09 wiki!
 - 02‐wynner -- [week 2](https://github.com/anna-wynn/molab-2025-09-wynner/tree/main/week%202/asciiAssignmentWynner.playground)
 - 03‐maiigg -- [week2HWHouse](https://github.com/maiigg/molab-2025-09-maiigg/blob/main/week2/weekTwoHWMai.playground/Contents.swift)
 - 04‐audrrrrrrrey -- [week 2: ui render and learning ctd](https://github.com/audrrrrrrrey/molab-2025-09-audrrrrrrrey/tree/main/week%202)
-- 05‐rvbylee -- [Title](your repo link)
+- 05‐rvbylee -- [Week 2 Butterfly Ascii](https://github.com/rvbylee/molab-2025-09-rvbylee/tree/main/Week%202/Ascii-week-2.playground)
 - 06‐Lizzzz56 -- [Holiday Cards](https://github.com/Lkxxxxin56/molab-2025-09-lizzzz/tree/main/Week2/holiday%20icons.playground)
 - 07‐aninaninnannin -- [Title](your repo link)
 - 08‐NekoHime -- [Title](your repo link)
