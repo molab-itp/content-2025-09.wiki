@@ -21,7 +21,7 @@ Welcome to the content-2025-09 wiki!
 - 06‐Lizzzz56 -- [Holiday Cards](https://github.com/Lkxxxxin56/molab-2025-09-lizzzz/tree/main/Week2/holiday%20icons.playground)
 - 07‐aninaninnannin -- [Title](your repo link)
 - 08‐NekoHime -- [Title](your repo link)
-- 09‐Ss -- [Title](your repo link)
+- 09‐Ss -- [Week2_prairie](https://github.com/ys5164-sophia/molab-2025-09-Ss/tree/main/Week2)
 - 10‐jerry -- [Week2](https://github.com/jerryisjenny/molab-2025-09-jerry/tree/main/Week02)
 - 11‐AC -- [Week 2](https://github.com/annac777/molab-2025-09-AC/tree/main/week02/Option_1_ASCII_Text.playground)
 - 12‐stellacwx -- [Week02 Homework](https://github.com/stellacwx/molab-2025-09-stellacwx/tree/main/Week02)
