@@ -1,8 +1,8 @@
 Favorite app: Notes app
 
-**Week01 Homework Documentation**
+# Week01 Homework Documentation
 
-Part 1 — Learning Swift
+## Part 1 — Learning Swift
 
 I decided to use the 100 days of swift tutorials
 
@@ -55,16 +55,16 @@ Main concepts:
 - Can have external and internal parameter labels
 
 
-Part 2 — Creating a playground that produces text art
+## Part 2 — Creating a playground that produces text art
 
 Following the example in the homework assignment, I created one function that generates a random 5x5 text art using color blocks with code that made more sense to me. I also created a function that generates a sunset using the same blocks. For both, I first tried to fit everything into their respective functions, but I found making helper functions made the code shorter and easier to navigate. I created one helper function that generates a random color block, and then one helper function that generates a solid line of color. Lastly, using the same generateSolidColorLine function, I created a function that generates a rainbow whose length depends on what is passed into the function. Creating the functions was very manageable once I created the helper functions. One issue is that I don’t know if there would be a more consistent way to write the code, since the first function pulls the colors from an array of Strings while the other two just create the color as a String within the function. However, I had no issues with the code not running or any bugs. 
 
 
 
 
-**Week02 Homework Documentation**
+# Week02 Homework Documentation
 
-Part 1 — Learning Swift
+## Part 1 — Learning Swift
 
 I spent about 6 hours
 
@@ -105,6 +105,6 @@ Main concepts:
 - Cannot reference regular properties/methods from static properties/methods, but can do the other way around
 
 
-Part 2 — Image Playground
+## Part 2 — Image Playground
 
 I chose to try the UI image render, following UIRender’s render fill playground. I created a 1024 x 1024 sunset using UIColor’s built-in colors. First, I laid down the base colors of the sunset, then created a function that creates a bit of blending for a smoother transition between colors. Then, I added the sun and created another function to create some of the details of the sun’s reflection on the ocean. I think this was a fun playground to try out, definitely took some time to figure out the order of what I should render first to make it easiest to code. I think it can be improved on efficiency and in the future I can try to make the sunset even more details, but I think it turned out well.
