@@ -1,4 +1,10 @@
-fav app: google maps
+# Swift Basics
+
+## Week02
+- spent ~4 hours continuing with days 7,8...13
+- having prior experience in other programming languages is very useful in understanding the same concepts in Swift
+- i discovered some new concepts, such as extensions and protocols (which seem like C header files), may come in useful for building larger classes / structs or defining a base template
+- really frustrated with the strongly typed language... having to do a lot of int to double and back concatenations. 
 
 ## Week01
 - completed days 1-7 gradually throughout the week (spent around 2/3 hours)
