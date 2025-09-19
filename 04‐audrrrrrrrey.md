@@ -1,11 +1,11 @@
-#MoLab Weekly Documentation
+# MoLab Weekly Documentation
 
-##2 Swift Learning Continued
+## 2 Swift Learning Continued
 
 I've continued following the LinkedIn Learning tutorials and have started module 5 out of 7, on functions. So far I've covered Swift basics, variables, collections, and control flow, as well as completed challenge exercises on each one. I'll post my Notes on Swift learning, on Github next week.
 
 
-##1 Swift Learning Plan
+## 1 Swift Learning Plan
 
 I plan to use LinkedIn Learning to learn Swift since I learn best by watching videos. My plan is:
 
