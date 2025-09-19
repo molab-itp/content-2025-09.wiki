@@ -1,5 +1,4 @@
-Sam Mao
-My favorite app is instagram. I love reels.
+Sam M
 
 Week 1 Documentation
 
