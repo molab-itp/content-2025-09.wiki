@@ -18,7 +18,7 @@ Welcome to the content-2025-09 wiki!
 - 03‐maiigg -- [week2HWHouse](https://github.com/maiigg/molab-2025-09-maiigg/blob/main/week2/weekTwoHWMai.playground/Contents.swift)
 - 04‐audrrrrrrrey -- [Title](your repo link)
 - 05‐rvbylee -- [Title](your repo link)
-- 06‐Lizzzz56 -- [Title](your repo link)
+- 06‐Lizzzz56 -- [Holiday Cards](https://github.com/Lkxxxxin56/molab-2025-09-lizzzz/tree/main/Week2/holiday%20icons.playground)
 - 07‐aninaninnannin -- [Title](your repo link)
 - 08‐NekoHime -- [Title](your repo link)
 - 09‐Ss -- [Title](your repo link)
