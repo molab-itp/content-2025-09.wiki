@@ -13,7 +13,7 @@ Welcome to the content-2025-09 wiki!
 **Week 02 Homework Links**
 
 - nickname -- [Title of homework](Link to your homework repo molab-2025-09-nickname/week02)
-- 01‐oleks4ndr -- [Title](your repo link)
+- 01‐oleks4ndr -- [SunnyOrCloudy](https://github.com/oleks4ndr/molab-2025-09-oleks4ndr/tree/main/Week02/week02.playground)
 - 02‐wynner -- [week 2](https://github.com/anna-wynn/molab-2025-09-wynner/tree/main/week%202/asciiAssignmentWynner.playground)
 - 03‐maiigg -- [week2HWHouse](https://github.com/maiigg/molab-2025-09-maiigg/blob/main/week2/weekTwoHWMai.playground/Contents.swift)
 - 04‐audrrrrrrrey -- [week 2: ui render and learning ctd](https://github.com/audrrrrrrrey/molab-2025-09-audrrrrrrrey/tree/main/week%202)
