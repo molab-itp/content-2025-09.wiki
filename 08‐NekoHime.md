@@ -8,4 +8,4 @@ Week 2 Documentation
 
 ~7-8 hrs, 100 days of swift, ended for day 6.
 
-I did a review for the past week's work and for this week finished both homework for this week and makeup for last week. 
+I did a review for the past week's work and for this week finished both homework for this week and makeup for last week. Also worked on learning html and css.
