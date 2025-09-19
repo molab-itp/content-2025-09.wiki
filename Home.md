@@ -5,6 +5,8 @@ Welcome to the content-2025-09 wiki!
 - enter required links below
 - [details](https://github.com/molab-itp/content-2025-09/blob/main/weeks/03_swiftui.md#homework-week03)
 
+**Homework Links**
+
 - nickname -- [Title of homework](Link to your homework repo molab-2025-09-nickname/week03)
 - 01‐oleks4ndr -- [Title](your repo link)
 - 02‐wynner -- [Title of homework](your repo link)
