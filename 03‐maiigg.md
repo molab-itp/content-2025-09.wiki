@@ -1,3 +1,5 @@
+- [repo](https://github.com/maiigg/molab-2025-09-maiigg)
+# weekly
 **# Week 1 **
 
 *  4 Hours of 100 Days of Swift (Days 1-7)
