@@ -40,7 +40,7 @@ Welcome to the content-2025-09 wiki!
 - jht -- [week 1 playground](https://github.com/molab-itp/molab-2025-09-jht/tree/main/week01/MyPlayground.playground)
 - maiigg -- [Homework Week01 - Four Seasons](https://github.com/maiigg/molab-2025-09-maiigg/blob/main/week1/week1HW1.playground/Contents.swift)
 - aninaninnannin -- [week1 assignment](https://github.com/aninaninnannin/molab-2025-09-aninaninnannin/tree/main/week1)
-- Audrey ‐‐ [week 1: learning plan and text art](https://github.com/audrrrrrrrey/molab-2025-09-audrrrrrrrey/tree/main/week%201)
+- audrrrrrrrey ‐‐ [week 1: learning plan and text art](https://github.com/audrrrrrrrey/molab-2025-09-audrrrrrrrey/tree/main/week%201)
 - Lkxxxxin56 -- [Week01-Text Art](https://github.com/Lkxxxxin56/molab-2025-09-lizzzz/wiki/Week-01-%E2%80%90-Text-Art)
 - olesk4ndr -- [Week1_Sunset](https://github.com/oleks4ndr/molab-2025-09-oleks4ndr/tree/main/Week01)
 - stellacwx -- [Week01 Homework](https://github.com/stellacwx/molab-2025-09-stellacwx/tree/main/Week01)
