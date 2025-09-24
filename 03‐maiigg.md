@@ -13,6 +13,6 @@
 
 **# Week 3 ** 
 
-* 2 hrs of 100 Days of Swift(Day 12(review) - 14)  - CLASSES, PROTOCOLS, 
+* 2 hrs of 100 Days of Swift(Day 12(review) - 14)  - CLASSES, PROTOCOLS,opaque return types, extensions
 * I am used to the ideas of classes from java, and protocols seem to be really similar to interfaces
 
