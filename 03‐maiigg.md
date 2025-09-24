@@ -18,4 +18,5 @@
 * Still a little confused about the difference between structs and classes, other than inheritance
 * 2 hrs of 100 Days of Swift(Day 12(review) - 14)  - CLASSES, PROTOCOLS,opaque return types, extensions, optionals
 * I am used to the ideas of classes from java, and protocols seem to be really similar to interfaces
+* nil coalescing ??  -> basically if nil return this 
 * if let and guard almost feels like try and except in python and java!
