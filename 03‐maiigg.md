@@ -10,3 +10,8 @@
 
 *  3 Hours of 100 Days of Swift (Day 8-12) 
 *  3-4 Hours for Week 2 Coding Assignment
+
+**# Week 3 ** 
+
+* 2 hrs of 100 Days of Swift(Day 12(review) - 14) 
+
