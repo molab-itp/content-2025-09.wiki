@@ -44,7 +44,7 @@ Welcome to the content-2025-09 wiki!
 - 11‐AC -- [Week 2](https://github.com/annac777/molab-2025-09-AC/tree/main/week02/Option_1_ASCII_Text.playground)
 - 12‐stellacwx -- [Week02 Homework](https://github.com/stellacwx/molab-2025-09-stellacwx/tree/main/Week02)
 - 13‐ymy1806 -- [Week 2](https://github.com/brendaayang/molab-2025-09-ymy1806/blob/main/Week%202/Week%202.playground/Contents.swift)
-- 14‐CrystalZBY -- [Title](your repo link)
+- 14‐CrystalZBY -- [Week 2](https://github.com/CrystalZBY/MoLab-202509-CrystalZBY/tree/main/Wk%2002/Week%2002%20hw.playground)
 
 ## Week 01 Homework
 
