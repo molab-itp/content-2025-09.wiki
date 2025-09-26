@@ -6,7 +6,7 @@
 * 4~ hours on 100 Days of SwiftUI day 4-7
 * Following the 100 Days was slow... I was taking notes because I would forget the differences between similar things.
 * Finished Week 2 homework and followed up on the missing class. Figured out my apple account issues... 
-* I tried to create a SwiftUI app, but the project showed an error "Failed to build the scheme." with 11 other errors... That was before I could start doing anything...
+* I tried to create a SwiftUI app, but the project showed an error "Failed to build the scheme." with 11 other errors... That was before I could start doing anything... Had so much trouble with the SwiftUI project. Github is not pushing the local project. Tried to write something in the project, but the canvas can't show anything because of the errors. REALLY NEED HELP WITH THIS!!
 
 ### Wk 01
 - [week01_text art](https://github.com/CrystalZBY/MoLab-202509-CrystalZBY/tree/main/Week%201/W1-HW.playground)
