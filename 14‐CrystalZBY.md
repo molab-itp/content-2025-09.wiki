@@ -10,7 +10,7 @@
 * I tried to create a SwiftUI app, but the project showed an error "Failed to build the scheme." with 11 other errors... That was before I could start doing anything... Had so much trouble with the SwiftUI project. Github is not pushing the local project. Tried to write something in the project, but the canvas can't show anything because of the errors. Not sure what I did while creating the new Swift project, but it seems like it messed up with Github and Swift a lot... REALLY NEED HELP WITH THIS!!
 
 ### Wk 02
-* [wk02_hw](https://github.com/CrystalZBY/MoLab-202509-CrystalZBY/tree/main/Wk%2003/Wk%2003%20-%20day6-notes.playground)
+* [wk02_hw](https://github.com/CrystalZBY/MoLab-202509-CrystalZBY/tree/main/Wk%2002/Week%2002%20hw.playground)
 
 ### Wk 01
 * [week01_text art](https://github.com/CrystalZBY/MoLab-202509-CrystalZBY/tree/main/Week%201/W1-HW.playground)
