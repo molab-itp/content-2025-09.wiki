@@ -14,7 +14,7 @@ Welcome to the content-2025-09 wiki!
 - 04‐audrrrrrrrey -- [week 3: waves, canvas explore mod](https://github.com/audrrrrrrrey/molab-2025-09-audrrrrrrrey/tree/main/week%203)
 - 05‐rvbylee -- [Title of homework](your repo link)
 - 06‐Lizzzz56 -- [Emoji Wallpaper](https://github.com/Lkxxxxin56/molab-2025-09-lizzzz/tree/main/03-Canvas-Explore)
-- 07‐aninaninnannin -- [Title of homework](your repo link)
+- 07‐aninaninnannin -- [week3](https://github.com/aninaninnannin/molab-2025-09-aninaninnannin/tree/main/week3/week3%20assignment)
 - 08‐NekoHime -- [Title of homework](your repo link)
 - 09‐Ss -- [Week3](https://github.com/ys5164-sophia/molab-2025-09-Ss/tree/main/Week3)
 - 10‐jerry -- [Week03](https://github.com/jerryisjenny/molab-2025-09-jerry/tree/main/Week03)
