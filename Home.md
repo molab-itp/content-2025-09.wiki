@@ -7,8 +7,8 @@ Welcome to the content-2025-09 wiki!
 
 **Homework Links**
 
-- nickname -- [Presents!](https://github.com/oleks4ndr/molab-2025-09-oleks4ndr/tree/main/Week03/hw3)
-- 01‐oleks4ndr -- [Title](your repo link)
+- nickname -- [Title of homework](Link to your homework repo molab-2025-09-nickname/week03)
+- 01‐oleks4ndr -- [Presents!](https://github.com/oleks4ndr/molab-2025-09-oleks4ndr/tree/main/Week03/hw3)
 - 02‐wynner -- [Title of homework](your repo link)
 - 03‐maiigg -- [IT IS RAINING](https://github.com/maiigg/molab-2025-09-maiigg/tree/main/week3/hw3Mai)
 - 04‐audrrrrrrrey -- [week 3: waves, canvas explore mod](https://github.com/audrrrrrrrey/molab-2025-09-audrrrrrrrey/tree/main/week%203)
