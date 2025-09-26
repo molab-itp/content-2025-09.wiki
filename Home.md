@@ -16,7 +16,7 @@ Welcome to the content-2025-09 wiki!
 - 06‐Lizzzz56 -- [Emoji Wallpaper](https://github.com/Lkxxxxin56/molab-2025-09-lizzzz/tree/main/03-Canvas-Explore)
 - 07‐aninaninnannin -- [Title of homework](your repo link)
 - 08‐NekoHime -- [Title of homework](your repo link)
-- 09‐Ss -- [Title of homework](your repo link)
+- 09‐Ss -- [Week3](https://github.com/ys5164-sophia/molab-2025-09-Ss/tree/main/Week3)
 - 10‐jerry -- [Week03](https://github.com/jerryisjenny/molab-2025-09-jerry/tree/main/Week03)
 - 11‐AC -- [Title of homework](your repo link)
 - 12‐stellacwx -- [Week03 Homework](https://github.com/stellacwx/molab-2025-09-stellacwx/tree/main/Week03)
