@@ -20,3 +20,5 @@
 * I am used to the ideas of classes from java, and protocols seem to be really similar to interfaces
 * nil coalescing ??  -> basically if nil return this 
 * if let and guard almost feels like try and except in python and java!
+*Part 2: 3 hrs of HW3, Created a screen of raining emojis, learned a new technique using timer to replicate a p5 animation style where I could change the speed to be very fast
+* took a long time to get the screen to do anything in the first place due to many many errors but I went through them one by one (e.g. syntax, wrong variables in the wrong places) 
