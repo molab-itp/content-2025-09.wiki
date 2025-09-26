@@ -2,4 +2,4 @@
 
 [Week02 Homework Comments](https://github.com/stellacwx/molab-2025-09-stellacwx/blob/main/Week02/Week02_HomeworkComments.md)
 
-[Week03 Homework Comments](https://developer.apple.com/documentation/swiftui/canvas)
+[Week03 Homework Comments](https://github.com/stellacwx/molab-2025-09-stellacwx/blob/main/Week03/Week03_HomeworkComments.md)
