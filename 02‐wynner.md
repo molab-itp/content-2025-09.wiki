@@ -84,3 +84,12 @@ For this assignment, I created a Swift Playground that loads and displays ASCII 
 
 100 Days of Fundamental Swift UI:
 - I completed and took notes on paper from day 7 - day 14
+
+----------------------------------------------------------------------
+
+Week 3 Documentation:
+
+When I first started this assignment, I struggled with understanding how to properly structure my SwiftUI files. I wasn’t sure if I needed multiple files or if I could keep everything in just two, so that part confused me at first. I also ran into simulator errors with strange log messages, which made me think something was wrong with my code when it actually wasn’t. Another challenge was figuring out how to set up my project with GitHub Desktop, since I kept getting the message about cloning only into empty folders. Through these challenges, I realized that a lot of the issues were more about workflow and setup rather than the actual Swift code. Once I got the basic Canvas code running, I enjoyed experimenting with arrays and random elements to create different outputs. I liked how simple changes, like adjusting the grid size, completely changed the look of my project. I also felt proud when I finally saw it working in the simulator after troubleshooting the errors. Overall, I learned that the process of debugging and fixing setup issues is just as important as writing the actual code, and it gave me more confidence working in Xcode.
+
+100 Days of Swift UI:
+- I completed another 7 days, however it was getting a little more confusing as all the functions came together. The quizzes were okay and I think it did help me solidify my understanding of the fundamentals.
