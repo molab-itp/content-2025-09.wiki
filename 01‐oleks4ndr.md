@@ -1,6 +1,11 @@
 - [repo](https://github.com/oleks4ndr/molab-2025-09-oleks4ndr)
 # Swift Basics
 
+## Week03
+- spent ~3-4 hours finishing up protocols, extensions, and optionals.
+- since Swift is a protocol-oriented language, its similar to other oop languages but with some differences.
+- starting to explore swiftUI and understanding the basic app structure.
+
 ## Week02
 - spent ~4 hours continuing with days 7,8...13
 - having prior experience in other programming languages is very useful in understanding the same concepts in Swift
