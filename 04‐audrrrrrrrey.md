@@ -1,6 +1,15 @@
 - [repo](https://github.com/audrrrrrrrey/molab-2025-09-audrrrrrrrey)
 # MoLab Weekly Documentation
 
+## 4 SwiftUI Learning Begins
+
+This week I covered days 16 to 22 of 100 Days of SwiftUI, building projects 1, 2, and the challenge between them. My notes, building from the weeks before, are [here](https://github.com/user-attachments/files/22670182/Swift.and.Swift.UI.Learning.pdf).
+
+I built an app called WeSplit to split money between multiple people, a challenge project that applied concepts from WeSplit to do length conversion, and a simple trivia game called Guess The Flag.
+
+I feel much better using Hacking with Swift than I did following LinkedIn Learning; I find the pacing to be much better and the challenges more directly applicable. I feel like I have a basic grasp of SwiftUI's structure (forms, navigation views, stacks) and UI elements (colors, buttons, alerts) now.
+
+
 ## 3 Swift Learning Completed
 This week I completed modules 1 through 7 on LinkedIn Learning. My notes are recorded [here](https://github.com/user-attachments/files/22552050/Swift.Learning.Documentation.pdf).
 
