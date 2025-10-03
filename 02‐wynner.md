@@ -79,7 +79,8 @@ Day 5 Notes
 
 ----------------------------------------------------------------------
 
-Week 2 Documentation:
+Week 2 
+--------
 
 For this assignment, I created a Swift Playground that loads and displays ASCII art stored in external .txt files. Instead of hardcoding ASCII art directly into the Swift file, I learned how to use the Resources folder in the Playground to store plain text files. Using the function load(_:), I was able to reuse the same code to print different files like text.txt, coffeemug.txt, icecream.txt, teabag.txt, and teapot.txt. This taught me how to work with Bundle.main and file handling in Swift, which is something I hadn’t done before.I ran into some challenges while setting everything up. At first, I wasn’t sure where the .txt files were supposed to come from or how to add them into Xcode. I learned that in a Swift Playground, you have to add them into the Resources folder so that Bundle.main can actually find them. Once I figured out how to create .txt files in Xcode and paste ASCII art into them, the code finally worked. Another challenge was understanding how to put my project on GitHub. I used GitHub Desktop to move my Playground into my existing repository, commit the changes, and push them online.
 
@@ -88,7 +89,8 @@ For this assignment, I created a Swift Playground that loads and displays ASCII 
 
 ----------------------------------------------------------------------
 
-Week 3 Documentation:
+Week 3 
+--------
 
 When I first started this assignment, I struggled with understanding how to properly structure my SwiftUI files. I wasn’t sure if I needed multiple files or if I could keep everything in just two, so that part confused me at first. I also ran into simulator errors with strange log messages, which made me think something was wrong with my code when it actually wasn’t. Another challenge was figuring out how to set up my project with GitHub Desktop, since I kept getting the message about cloning only into empty folders. Through these challenges, I realized that a lot of the issues were more about workflow and setup rather than the actual Swift code. Once I got the basic Canvas code running, I enjoyed experimenting with arrays and random elements to create different outputs. I liked how simple changes, like adjusting the grid size, completely changed the look of my project. I also felt proud when I finally saw it working in the simulator after troubleshooting the errors. Overall, I learned that the process of debugging and fixing setup issues is just as important as writing the actual code, and it gave me more confidence working in Xcode.
 
@@ -97,5 +99,7 @@ When I first started this assignment, I struggled with understanding how to prop
 
 ---------------------------------------------------------------------
 
-Week 4 documentation:
+Week 4 
+-------
+
 I created a SwiftUI app with two different pages (and different functions) the first one is a live clock (knowledge from previous network media class). I also wanted to make it into a stopwatch, where I can do a countdown. I think one of the biggest challenges for me was to get the clock to work because I had a very similar project that I did in my networked media class with clocks and therefore I was trying to get the code to work, however, I realized that the set up was a lot different than doing it on VS Code, therefore, I asked ChatGPT if it could help me with merging my code using Swift. For errors, at first when I tried to simulate it, it mentioned an “auto connect” error which I figured out after it was because I did not import Combine.
