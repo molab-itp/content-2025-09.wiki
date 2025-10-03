@@ -1,11 +1,11 @@
 - [repo](https://github.com/jerryisjenny/molab-2025-09-jerry)
 # Weekly
-Day 1-7
+Week1: Day 1-7
 In the first week, I familiarized myself with Swift by following Days 1 to 14 of the "100 Days of SwiftUI" tutorial, spending approximately three hours in total. This time I studied Days 1-6 and part of Day 7. I plan to study Days 7-11 in the second week and complete the remaining content in the third week. 
 For the content in Days 1-6, since I had already encountered most of it in my Python class, I spent most of my time adapting to Swift's syntax and restructuring my knowledge framework while following the tutorial. Enums and Type annotations were completely new concepts to me, so I initially struggled with learning them and couldn't quite understand where they should be used - this was one of the difficulties I encountered. 
 Additionally, another challenge I'm currently experiencing is the disconnect between what I've learned and practical application. With some code, if given clear instructions I can write it, but I'm unable to analyze and break down all the necessary steps needed to achieve a target outcome based on a goal alone.
 
-Day 7-10
+Week2: Day 7-10
 
 This week I studied Day 7 to Day 10. Since I spent too much time on the closure section, I postponed Day 11 to next week. Because I had already been exposed to many similar concepts before, the closure part was where I spent the most time. For me, it was a completely unfamiliar concept, so I had to spend a long time understanding it.
 The points that confused me the most were:
@@ -13,7 +13,7 @@ The points that confused me the most were:
 2. Its function is still relatively abstract to me—I often don’t understand in what situations I should use it.
 To deepen my understanding, I plan to let AI give me some hypothetical scenarios so I can try writing corresponding code. Although I’ve already started doing this, I think the amount of practice is not enough to achieve the results I want, so I’ve decided to keep pushing forward with more exercises.
 
-Day 11-14
+Week3: Day 11-14
 
 I spent about eight hours in total studying the content from Day 11 to Day 14. When learning about structs, I relied on my prior understanding of classes to make sense of them, so this time I first spent quite a bit of time understanding the differences between the two. Since my previous knowledge of classes was not systematic, I focused mainly on two questions in the class module: How to add initializers for classes and How to create a deinitializer for a class.
 The content in Day 13 and Day 14 was also a completely new area for me, so I spent extra time trying to understand them. I made use of AI to generate practical examples and analyze the functions of these concepts, but perhaps because my current understanding of code is still limited to relatively shallow, visual feedback, I still find the aspects related to data processing rather abstract. Next week, I will focus on summarizing the knowledge points that I’m still not familiar with and organize them into a separate document to serve as supplementary material.
