@@ -31,3 +31,4 @@
 **# WEEK 5 ** 
 
 * @Environment is REQUIRED to be able to connect/access the changes in whatever sensor/lowlevel apple detectors 
+* @AppStorage - WILL SAVE THE VALUE EVEN IF APP CLOSED AND REOPENED 
