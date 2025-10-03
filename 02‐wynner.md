@@ -1,6 +1,7 @@
 - [repo](https://github.com/anna-wynn/molab-2025-09-wynner)
-# Fundamentals of Swift Progress Week 1
+# Wiki Page
 
+week 1
 -----
 Day 1 Notes
 - var = can change
