@@ -15,7 +15,7 @@ Welcome to the content-2025-09 wiki!
 - 05‐rvbylee -- [Title of homework](your repo link)
 - 06‐Lizzzz56 -- [Title of homework](your repo link)
 - 07‐aninaninnannin -- [Title of homework](your repo link)
-- 08‐NekoHime -- [Title of homework](your repo link)
+- 08‐NekoHime -- [Timer](https://github.com/SamMao0125/molab-2025-09-nekohime)
 - 09‐Ss -- [Week4](https://github.com/ys5164-sophia/molab-2025-09-Ss/tree/main/time)
 - 10‐jerry -- [Week4](https://github.com/jerryisjenny/molab-2025-09-jerry/tree/main/Week04/Week04Assignment)
 - 11‐AC -- [Week04](https://github.com/annac777/molab-2025-09-AC/tree/main/week04)
