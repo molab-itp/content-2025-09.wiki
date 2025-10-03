@@ -17,3 +17,9 @@ Day 11-14
 
 I spent about eight hours in total studying the content from Day 11 to Day 14. When learning about structs, I relied on my prior understanding of classes to make sense of them, so this time I first spent quite a bit of time understanding the differences between the two. Since my previous knowledge of classes was not systematic, I focused mainly on two questions in the class module: How to add initializers for classes and How to create a deinitializer for a class.
 The content in Day 13 and Day 14 was also a completely new area for me, so I spent extra time trying to understand them. I made use of AI to generate practical examples and analyze the functions of these concepts, but perhaps because my current understanding of code is still limited to relatively shallow, visual feedback, I still find the aspects related to data processing rather abstract. Next week, I will focus on summarizing the knowledge points that I’m still not familiar with and organize them into a separate document to serve as supplementary material.
+
+Week4
+
+For this project, I mainly followed the audio state demo file provided by the professor. I imitated part of the Apple Music UI style, trying to make the interface as simple as possible, and used SF Symbols to make it look more visually appealing. Since I needed to create two different screens, I was inspired by DJs and wanted to implement a feature that mimics DJ scratching sound effects. To achieve this, I used AI tools to learn how to process this effect. Through this process, I learned how to make greater use of AVFoundation’s capabilities.
+
+However, I still have an unresolved issue: when I switch back from one page to the main page, white corner animations appear on the four edges of the screen. I tried changing the background color in both the ContentView and at the App level, but it didn’t solve the problem.
