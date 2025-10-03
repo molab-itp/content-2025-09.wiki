@@ -11,7 +11,7 @@ Welcome to the content-2025-09 wiki!
 - 01‐oleks4ndr -- [Title](your repo link)
 - 02‐wynner -- [Title of homework](your repo link)
 - 03‐maiigg -- [Emoji Rain SOUND EDITION](https://github.com/maiigg/molab-2025-09-maiigg/tree/main/week4/hw4Mai)
-- 04‐audrrrrrrrey -- [Title of homework](your repo link)
+- 04‐audrrrrrrrey -- [week 4: tune toy audio app](https://github.com/audrrrrrrrey/molab-2025-09-audrrrrrrrey/tree/main/week%204)
 - 05‐rvbylee -- [Title of homework](your repo link)
 - 06‐Lizzzz56 -- [Title of homework](your repo link)
 - 07‐aninaninnannin -- [Title of homework](your repo link)
