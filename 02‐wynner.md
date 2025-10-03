@@ -93,3 +93,8 @@ When I first started this assignment, I struggled with understanding how to prop
 
 100 Days of Swift UI:
 - I completed another 7 days, however it was getting a little more confusing as all the functions came together. The quizzes were okay and I think it did help me solidify my understanding of the fundamentals.
+
+---------------------------------------------------------------------
+
+Week 4 documentation:
+I created a SwiftUI app with two different pages (and different functions) the first one is a live clock (knowledge from previous network media class). I also wanted to make it into a stopwatch, where I can do a countdown. I think one of the biggest challenges for me was to get the clock to work because I had a very similar project that I did in my networked media class with clocks and therefore I was trying to get the code to work, however, I realized that the set up was a lot different than doing it on VS Code, therefore, I asked ChatGPT if it could help me with merging my code using Swift. For errors, at first when I tried to simulate it, it mentioned an “auto connect” error which I figured out after it was because I did not import Combine.
