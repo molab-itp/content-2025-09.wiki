@@ -9,7 +9,7 @@ Welcome to the content-2025-09 wiki!
 
 - nickname -- [Title of homework](Link to your homework repo molab-2025-09-nickname/week04)
 - 01‐oleks4ndr -- [Workout Timer App](https://github.com/oleks4ndr/molab-2025-09-oleks4ndr/tree/main/Week04)
-- 02‐wynner -- [Title of homework](your repo link)
+- 02‐wynner -- [week 4](https://github.com/anna-wynn/molab-2025-09-wynner/tree/main/week%204)
 - 03‐maiigg -- [Emoji Rain SOUND EDITION](https://github.com/maiigg/molab-2025-09-maiigg/tree/main/week4/hw4Mai)
 - 04‐audrrrrrrrey -- [week 4: tune toy audio app](https://github.com/audrrrrrrrey/molab-2025-09-audrrrrrrrey/tree/main/week%204)
 - 05‐rvbylee -- [Title of homework](your repo link)
