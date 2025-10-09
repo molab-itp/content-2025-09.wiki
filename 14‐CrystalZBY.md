@@ -2,6 +2,11 @@
 - [repo](https://github.com/CrystalZBY/MoLab-202509-CrystalZBY)
 
 # Weekly
+### Wk 05
+* 
+
+### Wk 04
+
 ### Wk 03
 * [wk03_attempt hw & notes](https://github.com/CrystalZBY/MoLab-202509-CrystalZBY/tree/main/Wk%2003/Wk%2003%20-%20day6-notes.playground)
 * 4~ hours on 100 Days of SwiftUI day 4-7
