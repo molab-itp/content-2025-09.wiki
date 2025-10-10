@@ -1,7 +1,8 @@
 # Final Project
 ## Ideas
 * How to take care of plant: scan plant & document, notification of watering, weather a specific part of room has suitable lighting
-* Art therapy: select draw how I feel/day
+* Art therapy: select draw how I feel/day 
+> * Existing apps: Apple Journal
 * Astrology: click and see which star in which house & position means what
 * Bakery app (maybe??): helping a friend to build a menu app for his bakery; current website: https://www.breadeuphoria.org/
 
