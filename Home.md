@@ -21,7 +21,7 @@ Welcome to the content-2025-09 wiki!
 - 11‐AC -- [Week05](https://github.com/annac777/molab-2025-09-AC/tree/main/week05)
 - 12‐stellacwx -- [Title of homework](your repo link)
 - 13‐ymy1806 -- [Week 5](https://github.com/brendaayang/molab-2025-09-ymy1806/tree/main/Week%205/Week%205%20Assignment)
-- 14‐CrystalZBY -- [Title of homework](your repo link)
+- 14‐CrystalZBY -- [continued wk04](https://github.com/CrystalZBY/MoLab-202509-CrystalZBY/tree/main/Wk04/Wk04-hw)
 
 ## Week 04 Homework
 
@@ -44,7 +44,7 @@ Welcome to the content-2025-09 wiki!
 - 11‐AC -- [Week04](https://github.com/annac777/molab-2025-09-AC/tree/main/week04)
 - 12‐stellacwx -- [Week04 Homework](https://github.com/stellacwx/molab-2025-09-stellacwx/tree/main/Week04)
 - 13‐ymy1806 -- [Week 4](https://github.com/brendaayang/molab-2025-09-ymy1806/tree/main/Week%204)
-- 14‐CrystalZBY -- [Title of homework](your repo link)
+- 14‐CrystalZBY -- [wk04_white noise](https://github.com/CrystalZBY/MoLab-202509-CrystalZBY/tree/main/Wk04/Wk04-hw)
 
 ## Week 03 Homework
 
