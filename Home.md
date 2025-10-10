@@ -16,7 +16,7 @@ Welcome to the content-2025-09 wiki!
 - 06‐Lizzzz56 -- [Title of homework](your repo link)
 - 07‐aninaninnannin -- [week5](https://github.com/aninaninnannin/molab-2025-09-aninaninnannin/tree/main/week5)
 - 08‐NekoHime -- [Title of homework](your repo link)
-- 09‐Ss -- [Title of homework](your repo link)
+- 09‐Ss -- [Week5](https://github.com/ys5164-sophia/molab-2025-09-Ss/tree/main/Week5/game)
 - 10‐jerry -- [Week05](https://github.com/jerryisjenny/molab-2025-09-jerry/tree/main/Week05/Week05Assignment)
 - 11‐AC -- [Week05](https://github.com/annac777/molab-2025-09-AC/tree/main/week05)
 - 12‐stellacwx -- [Week05 Homework](https://github.com/stellacwx/molab-2025-09-stellacwx/tree/main/Week05)
