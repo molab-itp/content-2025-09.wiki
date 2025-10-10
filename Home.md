@@ -9,7 +9,7 @@ Welcome to the content-2025-09 wiki!
 
 - nickname -- [Title of homework](Link to your homework repo molab-2025-09-nickname/week05)
 - 01‐oleks4ndr -- [Title](your repo link)
-- 02‐wynner -- [Title of homework](your repo link)
+- 02‐wynner -- [week 5 (navigation)](https://github.com/anna-wynn/molab-2025-09-wynner/tree/main/TimeAudio/TimeAudio)
 - 03‐maiigg -- [The Secret](https://github.com/maiigg/molab-2025-09-maiigg/tree/main/week5/hw5Mai/hw5Mai)
 - 04‐audrrrrrrrey -- [Title of homework](your repo link)
 - 05‐rvbylee -- [Title of homework](your repo link)
