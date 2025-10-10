@@ -6,7 +6,7 @@
 
 # Weekly
 ### Wk 05
-* [wk04_white noise player](Wk04/Wk04-hw)
+* [wk04_white noise player](https://github.com/CrystalZBY/MoLab-202509-CrystalZBY/tree/main/Wk04/Wk04-hw)
 * Worked on my audio app. Tried to create a two page app. The content view page has options of "forest" or "camping" environment. When clicking on the image/text, it will navigate to the next page where shows the four white noises in each environment. 
 * **Problems** My second page kept showing "Preview Crashed" in XCode, but there were no errors shown. I thought it might be the problem with my audio files. But nothing changed even if I have fixed the issue. 
 * **Questions** I am still not sure how to add the README file...
