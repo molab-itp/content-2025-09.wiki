@@ -1,10 +1,10 @@
 # Final Project
 ## Ideas
 * How to take care of plant: scan plant & document, notification of watering, weather a specific part of room has suitable lighting
-> Existing apps: 
++ Existing apps: 
 * **Art therapy: select draw how I feel/day ** 
-* + I like this idea the most right now
-> Existing apps: [PictureThis](https://www.picturethisai.com/), [Plant Identifier](https://identify.plantnet.org/)
++ I like this idea the most right now
++ Existing apps: [PictureThis](https://www.picturethisai.com/), [Plant Identifier](https://identify.plantnet.org/)
 * Astrology: click and see which star in which house & position means what
 * Bakery app (maybe??): helping a friend to build a menu app for his bakery; current website: https://www.breadeuphoria.org/
 
@@ -24,7 +24,7 @@
 * Finished Week 2 homework and followed up on the missing class. Figured out my apple account issues... 
 * I tried to create a SwiftUI app, but the project showed an error "Failed to build the scheme." with 11 other errors... That was before I could start doing anything... Had so much trouble with the SwiftUI project. Github is not pushing the local project. Tried to write something in the project, but the canvas can't show anything because of the errors. Not sure what I did while creating the new Swift project, but it seems like it messed up with Github and Swift a lot... REALLY NEED HELP WITH THIS!!
 * Final Project research: some apps I like that I would like to make something similar
-> Wooden Fish https://apps.apple.com/us/app/wooden-fish/id1522144157
++ Wooden Fish https://apps.apple.com/us/app/wooden-fish/id1522144157
 
 ### Wk 02
 * [wk02_hw](https://github.com/CrystalZBY/MoLab-202509-CrystalZBY/tree/main/Wk%2002/Week%2002%20hw.playground)
