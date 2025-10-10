@@ -1,4 +1,3 @@
-# Repo
 [repo](https://github.com/CrystalZBY/MoLab-202509-CrystalZBY)
 
 # Weekly
