@@ -23,3 +23,11 @@ Week4
 For this project, I mainly followed the audio state demo file provided by the professor. I imitated part of the Apple Music UI style, trying to make the interface as simple as possible, and used SF Symbols to make it look more visually appealing. Since I needed to create two different screens, I was inspired by DJs and wanted to implement a feature that mimics DJ scratching sound effects. To achieve this, I used AI tools to learn how to process this effect. Through this process, I learned how to make greater use of AVFoundation’s capabilities.
 
 However, I still have an unresolved issue: when I switch back from one page to the main page, white corner animations appear on the four edges of the screen. I tried changing the background color in both the ContentView and at the App level, but it didn’t solve the problem.
+
+Week5
+
+This week, based on last week’s music player project, I added an adjustable playback progress bar. I used the timer example to achieve this feature. I applied the onReceive function from the example to record the progress, but at first, when I wrote the line
+let timer = Timer.publish(every: 0.5, on: .main, in: .common).autoconnect()
+an error appeared. With the help of AI, I learned that I needed to import Combine, which solved the problem.
+
+This week, I also reviewed some of the previous Swift lessons and started learning SwiftUI Project 1, because I realized I had forgotten some earlier content. Due to a heavy workload during midterm season, I only managed to complete one project this week.
