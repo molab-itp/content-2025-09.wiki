@@ -1,4 +1,8 @@
-[repo](https://github.com/CrystalZBY/MoLab-202509-CrystalZBY)
+# Final Project
+## Ideas
+* How to take care of plant: scan plant & document, notification of watering, weather a specific part of room has suitable lighting
+* Art therapy: select draw how I feel/day
+* Astrology: click and see which star in which house & position means what
 
 # Weekly
 ### Wk 05
@@ -24,4 +28,6 @@
 ### Wk 01
 * [week01_text art](https://github.com/CrystalZBY/MoLab-202509-CrystalZBY/tree/main/Week%201/W1-HW.playground)
 * 3~ hours on 100 Days of SwiftUI day 1-3
+
+[repo](https://github.com/CrystalZBY/MoLab-202509-CrystalZBY)
 
