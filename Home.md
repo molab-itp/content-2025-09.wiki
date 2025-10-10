@@ -44,7 +44,7 @@ Welcome to the content-2025-09 wiki!
 - 11‐AC -- [Week04](https://github.com/annac777/molab-2025-09-AC/tree/main/week04)
 - 12‐stellacwx -- [Week04 Homework](https://github.com/stellacwx/molab-2025-09-stellacwx/tree/main/Week04)
 - 13‐ymy1806 -- [Week 4](https://github.com/brendaayang/molab-2025-09-ymy1806/tree/main/Week%204)
-- 14‐CrystalZBY -- [wk04_white noise](https://github.com/CrystalZBY/MoLab-202509-CrystalZBY/tree/main/Wk04/Wk04-hw)
+- 14‐CrystalZBY -- [wk04_White Noise Player](https://github.com/CrystalZBY/MoLab-202509-CrystalZBY/tree/main/Wk04/Wk04-hw)
 
 ## Week 03 Homework
 
