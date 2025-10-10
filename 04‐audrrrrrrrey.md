@@ -1,6 +1,11 @@
 - [repo](https://github.com/audrrrrrrrey/molab-2025-09-audrrrrrrrey)
 # MoLab Weekly Documentation
 
+## 5 SwiftUI Learning Continues
+This week I covered days 23-25 of 100 Days of SwiftUI, learning about how order affects modifiers, how to split up a view into multiple views, and how to use ViewModifiers for efficient coding. I also did a quick review of what has been covered so far.
+
+I felt after going though these videos that I would benefit from just reading through the SwiftUI documentation and seeing what's possible beyond what's covered in these tutorials. Doing this helped solidify my sense of the general structure of SwiftUI (for example, realizing why "Core" was attached to some specific components of the framework), as well as showed me the possibilities for my final project. In particular, I'm interested in learning more about Core Animation and Metal, which is used for creating 2D and 3D graphics for games.
+
 ## 4 SwiftUI Learning Begins
 
 This week I covered days 16 to 22 of 100 Days of SwiftUI, building projects 1, 2, and the challenge between them. My notes, building from the weeks before, are [here](https://github.com/user-attachments/files/22670182/Swift.and.Swift.UI.Learning.pdf).
