@@ -19,7 +19,7 @@ Welcome to the content-2025-09 wiki!
 - 09‐Ss -- [Title of homework](your repo link)
 - 10‐jerry -- [Week05](https://github.com/jerryisjenny/molab-2025-09-jerry/tree/main/Week05/Week05Assignment)
 - 11‐AC -- [Week05](https://github.com/annac777/molab-2025-09-AC/tree/main/week05)
-- 12‐stellacwx -- [Title of homework](your repo link)
+- 12‐stellacwx -- [Week05 Homework](https://github.com/stellacwx/molab-2025-09-stellacwx/tree/main/Week05)
 - 13‐ymy1806 -- [Week 5](https://github.com/brendaayang/molab-2025-09-ymy1806/tree/main/Week%205/Week%205%20Assignment)
 - 14‐CrystalZBY -- [continued wk04](https://github.com/CrystalZBY/MoLab-202509-CrystalZBY/tree/main/Wk04/Wk04-hw)
 
