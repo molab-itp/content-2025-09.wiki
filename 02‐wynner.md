@@ -103,3 +103,10 @@ Week 4
 -------
 
 I created a SwiftUI app with two different pages (and different functions) the first one is a live clock (knowledge from previous network media class). I also wanted to make it into a stopwatch, where I can do a countdown. I think one of the biggest challenges for me was to get the clock to work because I had a very similar project that I did in my networked media class with clocks and therefore I was trying to get the code to work, however, I realized that the set up was a lot different than doing it on VS Code, therefore, I asked ChatGPT if it could help me with merging my code using Swift. For errors, at first when I tried to simulate it, it mentioned an “auto connect” error which I figured out after it was because I did not import Combine.
+
+----------------------------------------------------------------------
+
+Week 5
+-------
+
+When I added the @AppStorage page to my app, one challenge I faced was figuring out how to integrate it with my existing navigation and environment setup without breaking the audio manager. I also realized that using the same storage keys from the example caused my data to overlap with older projects, so I changed them to unique names like "ta_username" and "ta_score". Another issue was that the live preview kept crashing until I ran the app directly on the simulator, since @AppStorage needs a proper runtime environment. I also had a small bug where my TextField didn’t update because I forgot to use the $ binding syntax. ChatGPT helped me understand how @AppStorage connects to UserDefaults and guided me through debugging these errors.
