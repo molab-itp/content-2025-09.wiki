@@ -3,6 +3,7 @@
 * How to take care of plant: scan plant & document, notification of watering, weather a specific part of room has suitable lighting
     + Existing apps: 
 * Art therapy: select draw how I feel/day
+    + Select mood of the day --> Take picture of surrounding with corresponding mood color filter 
     + I like this idea the most right now
     + Existing apps: [PictureThis](https://www.picturethisai.com/), [Plant Identifier](https://identify.plantnet.org/)
 * Astrology: click and see which star in which house & position means what
