@@ -58,7 +58,7 @@ Welcome to the content-2025-09 wiki!
 - 02‐wynner -- [week 3](https://github.com/anna-wynn/molab-2025-09-wynner/tree/main/week%203)
 - 03‐maiigg -- [IT IS RAINING](https://github.com/maiigg/molab-2025-09-maiigg/tree/main/week3/hw3Mai)
 - 04‐audrrrrrrrey -- [week 3: waves, canvas explore mod](https://github.com/audrrrrrrrey/molab-2025-09-audrrrrrrrey/tree/main/week%203)
-- 05‐rvbylee -- [Title of homework](your repo link)
+- 05‐rvbylee -- [Week 3 Random Circles](https://github.com/rvbylee/molab-2025-09-rvbylee/tree/main/Week%203)
 - 06‐Lizzzz56 -- [Emoji Wallpaper](https://github.com/Lkxxxxin56/molab-2025-09-lizzzz/tree/main/03-Canvas-Explore)
 - 07‐aninaninnannin -- [week3](https://github.com/aninaninnannin/molab-2025-09-aninaninnannin/tree/main/week3/week3%20assignment)
 - 08‐NekoHime -- [Week 3](https://github.com/SamMao0125/molab-2025-09-nekohime/tree/main/Week-3/Homework%203)
