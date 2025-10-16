@@ -1,6 +1,9 @@
 - [repo](https://github.com/audrrrrrrrey/molab-2025-09-audrrrrrrrey)
 # MoLab Weekly Documentation
 
+## 6 SwiftUI Learning Through Project
+Last week I got to a point where the 100 Days of SwiftUI tutorials were no longer directly applicable to class, so this week I didn't continue 100 Days of Swift. Instead, I started with the homework to manipulate the data saving demo and learned more about SwiftUI along the way as I ran into issues or curiosities.
+
 ## 5 SwiftUI Learning Continues
 This week I covered days 23-25 of 100 Days of SwiftUI, learning about how order affects modifiers, how to split up a view into multiple views, and how to use ViewModifiers for efficient coding. I also did a quick review of what has been covered so far.
 
