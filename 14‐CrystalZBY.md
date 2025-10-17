@@ -1,11 +1,11 @@
 # Final Project
 ## Ideas
 * How to take care of plant: scan plant & document, notification of watering, weather a specific part of room has suitable lighting
-    + Existing apps: 
+    + Existing apps: [PictureThis](https://www.picturethisai.com/), [Plant Identifier](https://identify.plantnet.org/)
 * Art therapy: select draw how I feel/day
     + Select mood of the day --> Take picture of surrounding with corresponding mood color filter 
     + I like this idea the most right now
-    + Existing apps: [PictureThis](https://www.picturethisai.com/), [Plant Identifier](https://identify.plantnet.org/)
+    + Existing apps:
 * Astrology: click and see which star in which house & position means what
 * Bakery app (maybe??): helping a friend to build a menu app for his bakery; current website: https://www.breadeuphoria.org/
 
