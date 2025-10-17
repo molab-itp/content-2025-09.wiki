@@ -15,7 +15,7 @@ Welcome to the content-2025-09 wiki!
 - 05‐rvbylee -- [Title of homework](your repo link)
 - 06‐Lizzzz56 -- [Wavelength Game 2](https://github.com/Lkxxxxin56/molab-2025-09-lizzzz/tree/main/Week6/Wavelength%20Mobile%20Game)
 - 07‐aninaninnannin -- [Title of homework](your repo link)
-- 08‐NekoHime -- [Title of homework](your repo link)
+- 08‐NekoHime -- [Cat Sphere Balance](https://github.com/SamMao0125/molab-2025-09-nekohime/tree/main/Week-6)
 - 09‐Ss -- [Title of homework](your repo link)
 - 10‐jerry -- [week06](https://github.com/jerryisjenny/molab-2025-09-jerry/tree/main/Week06/Week06Assignment)
 - 11‐AC -- [week06](https://github.com/annac777/molab-2025-09-AC/tree/main/week06)
