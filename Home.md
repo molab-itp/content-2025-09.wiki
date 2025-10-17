@@ -21,7 +21,7 @@ Welcome to the content-2025-09 wiki!
 - 11‐AC -- [week06](https://github.com/annac777/molab-2025-09-AC/tree/main/week06)
 - 12‐stellacwx -- [Week06 Homework](https://github.com/stellacwx/molab-2025-09-stellacwx/tree/main/Week06)
 - 13‐ymy1806 -- [Title of homework](your repo link)
-- 14‐CrystalZBY -- [Title of homework](your repo link)
+- 14‐CrystalZBY -- [wk06_Good Fortune](https://github.com/CrystalZBY/MoLab-202509-CrystalZBY/tree/main/Wk06/Wk06-hw)
 - 15‐Yuzhao -- [Title of homework](your repo link)
 
 ## Week 05 Homework
