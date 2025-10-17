@@ -22,6 +22,7 @@ Welcome to the content-2025-09 wiki!
 - 12‐stellacwx -- [Title of homework](your repo link)
 - 13‐ymy1806 -- [Title of homework](your repo link)
 - 14‐CrystalZBY -- [Title of homework](your repo link)
+- 15‐Yuzhao -- [Title of homework](your repo link)
 
 ## Week 05 Homework
 
