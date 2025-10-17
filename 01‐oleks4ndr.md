@@ -1,5 +1,15 @@
 - [repo](https://github.com/oleks4ndr/molab-2025-09-oleks4ndr)
-# Swift Basics
+# Weekly Updates
+
+## Week06
+- **Progress**: has been good this week. Starting to understand the Swift app-building workflow. Looking into the various wrappers (@AppStorage, @Observable, etc..). Continuing to develop the workout timer app from week 4, expanding on features.
+- **Problems**: thankfully, I haven't faced many problems with my learning process. My largest concern currently is time constraint, since there is so much to learn about Swift. 
+- **Plans**: I am really happy with how my workout timer app is turning out. I am planning to add numerous features to it in the coming week(s). Core features I am planning to add: another page with an "active" timer for time-based exercises, improve UX/UI (timer configuration page), add notifications, sounds, and haptics. 
+
+## Week05
+- explored various tutorials on how to structure and build apps with Swift.
+- reviews class examples, starting looking into documentation on haptics, notifications, and background tasks
+- unfortunately haven't had a lot of time this week to implement all the features I wish to have added to my app.
 
 ## Week04
 - spent ~4-5 hours working on the first app using SwiftUI with a timer. 
