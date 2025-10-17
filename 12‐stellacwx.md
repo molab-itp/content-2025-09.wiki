@@ -17,5 +17,8 @@ I spent about 5 hours finishing up the fundamentals this week, which were more d
 I spent about 6 hours coding a recipe book app for this week, which utilized a combination of the image UI demo and the slideshow demo shown in class. I was mainly learning as I coded, referring back to these two projects, the Hacking with Swift tutorials, and Apple's Developer Documentation for anything I needed help on.
 
 ## Week05
-[Week05 Homework Comments](https://github.com/stellacwx/molab-2025-09-stellacwx/tree/main/Week05)
+[Week05 Homework Comments](https://github.com/stellacwx/molab-2025-09-stellacwx/blob/main/Week05/Week05_HomeworkComments.md)
 I spent about 9 hours creating a virtual pantry app for this week, building off the AppStorage demo. In addition to building off the demo, I also wanted to experiment with stylizing the UI and implementing the CRUD features. It took much longer than I had anticipated and had more difficulty compared to previous weeks.
+
+## Week06
+[Week06 Homework Comments](https://github.com/stellacwx/molab-2025-09-stellacwx/blob/main/Week06/Week06_HomeworkComments.md)
