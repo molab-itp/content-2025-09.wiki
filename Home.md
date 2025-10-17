@@ -1,5 +1,29 @@
 Welcome to the content-2025-09 wiki!
 
+## Week 07 Homework
+
+- enter required links below
+- [details](https://github.com/molab-itp/content-2025-09/blob/main/weeks/07_photo.md#homework-week07)
+
+**Homework Links**
+
+- nickname -- [Title of homework](Link to your homework repo molab-2025-09-nickname/week07)
+- 01‐oleks4ndr -- [Title of homework](your repo link)
+- 02‐wynner -- [Title of homework](your repo link)
+- 03‐maiigg -- [Title of homework](your repo link)
+- 04‐audrrrrrrrey -- [Title of homework](your repo link)
+- 05‐rvbylee -- [Title of homework](your repo link)
+- 06‐Lizzzz56 -- [Title of homework](your repo link)
+- 07‐aninaninnannin -- [Title of homework](your repo link)
+- 08‐NekoHime -- [Title of homework](your repo link)
+- 09‐Ss -- [Title of homework](your repo link)
+- 10‐jerry -- [Title of homework](your repo link)
+- 11‐AC -- [Title of homework](your repo link)
+- 12‐stellacwx -- [Title of homework](your repo link)
+- 13‐ymy1806 -- [Title of homework](your repo link)
+- 14‐CrystalZBY -- [Title of homework](your repo link)
+- 15‐Yuzhao -- [Title of homework](your repo link)
+
 ## Week 06 Homework
 
 - enter required links below
