@@ -10,7 +10,7 @@ Welcome to the content-2025-09 wiki!
 - nickname -- [Title of homework](Link to your homework repo molab-2025-09-nickname/week06)
 - 01‐oleks4ndr -- [Title of homework](your repo link)
 - 02‐wynner -- [Title of homework](your repo link)
-- 03‐maiigg -- [Title of homework](your repo link)
+- 03‐maiigg -- [Simple Archive](https://github.com/maiigg/molab-2025-09-maiigg/tree/main/week6/hw6Mai)
 - 04‐audrrrrrrrey -- [week 6: music player with app storage and audio recording](https://github.com/audrrrrrrrey/molab-2025-09-audrrrrrrrey/tree/main/week%206/06%20saving%20data)
 - 05‐rvbylee -- [Title of homework](your repo link)
 - 06‐Lizzzz56 -- [Wavelength Game 2](https://github.com/Lkxxxxin56/molab-2025-09-lizzzz/tree/main/Week6/Wavelength%20Mobile%20Game)
