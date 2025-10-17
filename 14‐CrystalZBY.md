@@ -10,6 +10,11 @@
 * Bakery app (maybe??): helping a friend to build a menu app for his bakery; current website: https://www.breadeuphoria.org/
 
 # Weekly
+### Wk 06
+* [wk06_Good Fortune](https://github.com/CrystalZBY/MoLab-202509-CrystalZBY/tree/main/Wk06/Wk06-hw)
+* Caught up with Wk05 homework on storing data. Figured out playing audio which I had trouble with last week.
+* Start with ContentView. Click on the wooden fish to get +1 for good fortune. Click on "clear good fortune" to clear the score. Each click will triger the wooden fish sound. 
+
 ### Wk 05
 * [wk04_white noise player](https://github.com/CrystalZBY/MoLab-202509-CrystalZBY/tree/main/Wk04/Wk04-hw)
 * Worked on my audio app. Tried to create a two page app. The content view page has options of "forest" or "camping" environment. When clicking on the image/text, it will navigate to the next page where shows the four white noises in each environment. 
