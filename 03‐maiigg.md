@@ -35,3 +35,8 @@
 *To start out, I realise the lack of security in this particular app, since you can just make a login and sign into the same page everyone else is going anyways, but to get started with the mechanics of a login page, this was a very helpful learning experience. One of the main issues I had was the navigation to another page since the user HAS to be logged in, but I looked up on the internet a different version of NavigationView, Navigation Stack. The syntax is a little different, but I was able to add a conditional statement that makes sure isLoggedIn is true so that the page can load. Overall, I can't wait to expand on this for later.
 * @Environment is REQUIRED to be able to connect/access the changes in whatever sensor/lowlevel apple detectors 
 * @AppStorage - WILL SAVE THE VALUE EVEN IF APP CLOSED AND REOPENED 
+
+** Week 6 ** 
+* 6 hours on homework
+* 3 hours on navigating the JSON code, learning and knowing how the code actually works 
+*3 hours trying to do my own thing, which took longer than usual since I felt very uncomfortable with JSON 
