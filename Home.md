@@ -36,7 +36,7 @@ Welcome to the content-2025-09 wiki!
 - 03‐maiigg -- [The Secret](https://github.com/maiigg/molab-2025-09-maiigg/tree/main/week5/hw5Mai/hw5Mai)
 - 04‐audrrrrrrrey -- [week 5: music player with app storage](https://github.com/audrrrrrrrey/molab-2025-09-audrrrrrrrey/tree/main/week%205)
 - 05‐rvbylee -- [Title of homework](your repo link)
-- 06‐Lizzzz56 -- [Dial](https://github.com/Lkxxxxin56/molab-2025-09-lizzzz/tree/main/Week5/Wavelength%20Mobile%20Game)
+- 06‐Lizzzz56 -- [Wavelength Game 1](https://github.com/Lkxxxxin56/molab-2025-09-lizzzz/tree/main/Week5/Wavelength%20Mobile%20Game)
 - 07‐aninaninnannin -- [week5](https://github.com/aninaninnannin/molab-2025-09-aninaninnannin/tree/main/week5)
 - 08‐NekoHime -- [CatBalance](https://github.com/SamMao0125/molab-2025-09-nekohime/tree/main/Week-5)
 - 09‐Ss -- [Week5](https://github.com/ys5164-sophia/molab-2025-09-Ss/tree/main/Week5/game)
