@@ -31,3 +31,13 @@ let timer = Timer.publish(every: 0.5, on: .main, in: .common).autoconnect()
 an error appeared. With the help of AI, I learned that I needed to import Combine, which solved the problem.
 
 This week, I also reviewed some of the previous Swift lessons and started learning SwiftUI Project 1, because I realized I had forgotten some earlier content. Due to a heavy workload during midterm season, I only managed to complete one project this week.
+
+Week6
+
+This week, I followed the chipssave project to learn about JSON saving and loading. During this process, I encountered several issues.
+
+The first problem was that my data contained a date type, so I needed to set a specific encoding strategy to make it human-readable. To solve this, I asked Claude, who taught me to use .iso8601 to convert numbers into the standard date format.
+
+The second problem was related to music playback. Initially, I set the music to play upon clicking, but I noticed that whenever I entered a new page whether it was MediaPlayerView or ContentView the song would automatically play for half a second. Claude suggested preloading the audio into memory and adding a short loading delay before resuming playback at the previous position. This way, the progress bar and other UI elements would display correctly.
+
+This week, I also started learning about animation-related code, and I plan to continue next week, as I intend to include a startup animation in my final project software.
