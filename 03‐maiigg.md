@@ -41,3 +41,7 @@
 * 3 hours on navigating the JSON code, learning and knowing how the code actually works 
 * 3 hours trying to do my own thing, which took longer than usual since I felt very uncomfortable with JSON 
 * For this homework, since I was absent last week, despite watching the zoom recording, the idea of JSON files was still very confusing, so I wanted my homework to rely on one of the JSON examples heavily so I could follow along and understand everything as I went through the code. I am glad I did this since transfering the usage from the example to my project made me go through all the code, and I had to UNDERSTAND how everything worked to know what to change.
+
+**Week 7** 
+* so far: 3 hours on homework, working on combining filters together from InstaFilter project
+* current issue: trying to explore other filters from CIFilter but hueAdjust does nothing
