@@ -16,7 +16,7 @@ Welcome to the content-2025-09 wiki!
 - 06‐Lizzzz56 -- [Kaleidoscope](https://github.com/Lkxxxxin56/molab-2025-09-lizzzz/tree/main/Week7/Kaleidoscope)
 - 07‐aninaninnannin -- [Title of homework](your repo link)
 - 08‐NekoHime -- [Title of homework](your repo link)
-- 09‐Ss -- [Title of homework](your repo link)
+- 09‐Ss -- [MoodColor](https://github.com/ys5164-sophia/molab-2025-09-Ss/tree/main/Week7/MoodColor)
 - 10‐jerry -- [Title of homework](your repo link)
 - 11‐AC -- [Title of homework](your repo link)
 - 12‐stellacwx -- [Title of homework](your repo link)
