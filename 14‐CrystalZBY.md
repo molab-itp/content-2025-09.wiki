@@ -10,6 +10,12 @@
 * Bakery app (maybe??): helping a friend to build a menu app for his bakery; current website: https://www.breadeuphoria.org/
 
 # Weekly
+### Wk 07
+* [wk07](https://github.com/CrystalZBY/MoLab-202509-CrystalZBY/tree/main/Wk07/wk07-hw2)
+* [wk07-JSON attempt](https://github.com/CrystalZBY/MoLab-202509-CrystalZBY/tree/main/Wk07/Wk07-hw)
+* Tried connecting to the camera on the phone. 
+* Also tried understanding JSON, but planned too big again. 
+
 ### Wk 06
 * [wk06_Good Fortune](https://github.com/CrystalZBY/MoLab-202509-CrystalZBY/tree/main/Wk06/Wk06-hw)
 * Caught up with Wk05 homework on storing data. Figured out playing audio which I had trouble with last week.
