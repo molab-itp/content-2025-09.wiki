@@ -44,4 +44,6 @@
 
 **Week 7** 
 * so far: 3 hours on homework, working on combining filters together from InstaFilter project
+* next day: 2 more hours on HW, added the SAVE and Storage portion of my project, used chatgpt for debugging, still not sure how the placing of .environmentObject(Storage()) debugs or fixes things 
 * current issue: trying to explore other filters from CIFilter but hueAdjust does nothing
+* never figured this one out, so just stuck to the preset filters from InstaFilter
