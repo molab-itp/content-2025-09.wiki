@@ -1,6 +1,14 @@
 - [repo](https://github.com/oleks4ndr/molab-2025-09-oleks4ndr)
 # Weekly Updates
 
+## Week07
+- **Progress**: This week, I worked on adding new features to my application. I added a page where users can create progress logs, including an image and a description. I also improved the timer configuration menu to look like the native Apple timer picker. I added a better color scheme handling system, and limited users' ability to choose any color to only picking a theme (because not all colors work well in contrast). Overall, I am happy with the progress so far. 
+
+- **Problems**: One issue that I am encountering is that when thinking of adding new features, I find my old implementation to be lacking in some way. Because of this, I have to rework my prior work; for example, I had to rework how the timerObject works and which properties are observable or not. 
+
+- **Plans**: I am planning to implement the remaining features I have in the README for the latest homework submission, and to soon have the app be completely functional so that I can use it myself.
+
+
 ## Week06
 - **Progress**: has been good this week. Starting to understand the Swift app-building workflow. Looking into the various wrappers (@AppStorage, @Observable, etc..). Continuing to develop the workout timer app from week 4, expanding on features.
 - **Problems**: thankfully, I haven't faced many problems with my learning process. My largest concern currently is time constraint, since there is so much to learn about Swift. 
