@@ -17,7 +17,7 @@ Welcome to the content-2025-09 wiki!
 - 07‐aninaninnannin -- [pet Calendar](https://github.com/aninaninnannin/molab-2025-09-aninaninnannin/tree/main/week6)
 - 08‐NekoHime -- [CatEars (broken)](https://github.com/SamMao0125/molab-2025-09-nekohime)
 - 09‐Ss -- [MoodColor](https://github.com/ys5164-sophia/molab-2025-09-Ss/tree/main/Week7/MoodColor)
-- 10‐jerry -- [Week07](https://github.com/jerryisjenny/molab-2025-09-jerry)
+- 10‐jerry -- [Week07](https://github.com/jerryisjenny/molab-2025-09-jerry/tree/main/Week07/Week07Assignment)
 - 11‐AC -- [week07](https://github.com/annac777/molab-2025-09-AC/tree/main/week07)
 - 12‐stellacwx -- [Week07 Homework](https://github.com/stellacwx/molab-2025-09-stellacwx/tree/main/Week07)
 - 13‐ymy1806 -- [Week 7 Assignment](https://github.com/brendaayang/molab-2025-09-ymy1806/tree/main/Week%207/Week%207%20Assignment)
