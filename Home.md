@@ -11,7 +11,7 @@ Welcome to the content-2025-09 wiki!
 - 01‐oleks4ndr -- [Title of homework](your repo link)
 - 02‐wynner -- [week 7](https://github.com/anna-wynn/molab-2025-09-wynner/tree/main/ExpressionFilterApp)
 - 03‐maiigg -- [edit&Save](https://github.com/maiigg/molab-2025-09-maiigg/tree/main/week7/hw7Mai)
-- 04‐audrrrrrrrey -- [Title of homework](your repo link)
+- 04‐audrrrrrrrey -- [week 7: ar drawing app](https://github.com/audrrrrrrrey/molab-2025-09-audrrrrrrrey/tree/main/week%207/07%20photo%20manipulation%20and%20arkit)
 - 05‐rvbylee -- [Title of homework](your repo link)
 - 06‐Lizzzz56 -- [Kaleidoscope](https://github.com/Lkxxxxin56/molab-2025-09-lizzzz/tree/main/Week7/Kaleidoscope)
 - 07‐aninaninnannin -- [Title of homework](your repo link)
