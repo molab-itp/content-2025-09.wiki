@@ -22,3 +22,8 @@ I spent about 9 hours creating a virtual pantry app for this week, building off 
 
 ## Week06
 [Week06 Homework Comments](https://github.com/stellacwx/molab-2025-09-stellacwx/blob/main/Week06/Week06_HomeworkComments.md)
+This week, I continued working on the pantry app I had created last week, changing the item storage from AppStorage to JSON.
+
+## Week07
+[Week07 Homework Comments](https://github.com/stellacwx/molab-2025-09-stellacwx/blob/main/Week07/Week07_HomeworkComments.md)
+This week I created a journal that can add and delete entries, using the PhotoPicker.
