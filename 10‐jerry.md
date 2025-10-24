@@ -41,3 +41,7 @@ The first problem was that my data contained a date type, so I needed to set a s
 The second problem was related to music playback. Initially, I set the music to play upon clicking, but I noticed that whenever I entered a new page whether it was MediaPlayerView or ContentView the song would automatically play for half a second. Claude suggested preloading the audio into memory and adding a short loading delay before resuming playback at the previous position. This way, the progress bar and other UI elements would display correctly.
 
 This week, I also started learning about animation-related code, and I plan to continue next week, as I intend to include a startup animation in my final project software.
+
+Week7
+
+This week’s assignment was based on the example project, Instafilter. I modified it by adding different visual effects, and the whole process didn’t present any major difficulties. This week, I continued studying animations and started exploring how to turn images into 3D models. For my final project, I want to create a system where users can first edit an image and then generate a 3D model based on it. I think this will be a big challenge for me, but I’ve decided to start learning about it now.
