@@ -14,7 +14,7 @@ Welcome to the content-2025-09 wiki!
 - 04‐audrrrrrrrey -- [week 7: ar drawing app](https://github.com/audrrrrrrrey/molab-2025-09-audrrrrrrrey/tree/main/week%207/07%20photo%20manipulation%20and%20arkit)
 - 05‐rvbylee -- [Title of homework](your repo link)
 - 06‐Lizzzz56 -- [Kaleidoscope](https://github.com/Lkxxxxin56/molab-2025-09-lizzzz/tree/main/Week7/Kaleidoscope)
-- 07‐aninaninnannin -- [Title of homework](your repo link)
+- 07‐aninaninnannin -- [pet Calendar](https://github.com/aninaninnannin/molab-2025-09-aninaninnannin/tree/main/week6)
 - 08‐NekoHime -- [CatEars (broken)](https://github.com/SamMao0125/molab-2025-09-nekohime)
 - 09‐Ss -- [MoodColor](https://github.com/ys5164-sophia/molab-2025-09-Ss/tree/main/Week7/MoodColor)
 - 10‐jerry -- [Title of homework](your repo link)
