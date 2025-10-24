@@ -15,7 +15,7 @@ Welcome to the content-2025-09 wiki!
 - 05‐rvbylee -- [Title of homework](your repo link)
 - 06‐Lizzzz56 -- [Kaleidoscope](https://github.com/Lkxxxxin56/molab-2025-09-lizzzz/tree/main/Week7/Kaleidoscope)
 - 07‐aninaninnannin -- [Title of homework](your repo link)
-- 08‐NekoHime -- [Title of homework](your repo link)
+- 08‐NekoHime -- [CatEars (broken)](https://github.com/SamMao0125/molab-2025-09-nekohime)
 - 09‐Ss -- [MoodColor](https://github.com/ys5164-sophia/molab-2025-09-Ss/tree/main/Week7/MoodColor)
 - 10‐jerry -- [Title of homework](your repo link)
 - 11‐AC -- [week07](https://github.com/annac777/molab-2025-09-AC/tree/main/week07)
