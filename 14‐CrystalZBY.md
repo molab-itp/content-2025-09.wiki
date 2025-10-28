@@ -9,7 +9,14 @@
 * Astrology: click and see which star in which house & position means what
 * Bakery app (maybe??): helping a friend to build a menu app for his bakery; current website: https://www.breadeuphoria.org/
 
+## References
+* 
+
+
 # Weekly
+### Wk 08: Starting Final Project
+* Starting to work on the final project.
+
 ### Wk 07
 * [wk07](https://github.com/CrystalZBY/MoLab-202509-CrystalZBY/tree/main/Wk07/wk07-hw2)
 * [wk07-JSON attempt](https://github.com/CrystalZBY/MoLab-202509-CrystalZBY/tree/main/Wk07/Wk07-hw)
