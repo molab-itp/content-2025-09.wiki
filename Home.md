@@ -1,13 +1,13 @@
 Welcome to the content-2025-09 wiki!
 
-## Week 09 Homework
+<!-- ## Week 09 Homework
 
 - enter required links below
 - [details](https://github.com/molab-itp/content-2025-09/blob/main/weeks/09_multi.md#homework-week09)
 
 **Homework Links**
 
-- nickname -- [Title of homework](Link to your homework repo molab-2025-09-nickname/week09)
+- nickname -- [Title of homework](Link to your homework repo molab-2025-09-nickname/week09) -->
 
 ## Week 08 Homework
 
