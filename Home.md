@@ -8,7 +8,7 @@ Welcome to the content-2025-09 wiki!
 **Homework Links**
 
 - nickname -- [Title of homework](Link to your homework repo molab-2025-09-nickname/week08)
-- 01‐oleks4ndr -- [Title of homework](your repo link)
+- 01‐oleks4ndr -- [RestTimer v1.3](https://github.com/oleks4ndr/molab-2025-09-oleks4ndr/tree/main/Week07)
 - 02‐wynner -- [week 8](https://github.com/anna-wynn/molab-2025-09-wynner/tree/main/VideoManipulator)
 - 03‐maiigg -- [Old Filter Gallery](https://github.com/maiigg/molab-2025-09-maiigg/tree/main/week8/hw8Mai)
 - 04‐audrrrrrrrey -- [Title of homework](your repo link)
