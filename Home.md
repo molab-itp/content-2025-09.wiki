@@ -15,7 +15,7 @@ Welcome to the content-2025-09 wiki!
 - 05‐rvbylee -- [Title of homework](your repo link)
 - 06‐Lizzzz56 -- [Playful Player](https://github.com/Lkxxxxin56/molab-2025-09-lizzzz/tree/main/Week8/Playful%20Player/Playful%20Player)
 - 07‐aninaninnannin -- [Title of homework](your repo link)
-- 08‐NekoHime -- [Title of homework](your repo link)
+- 08‐NekoHime -- [Cat Ears Filter](https://github.com/SamMao0125/molab-2025-09-nekohime/tree/main/Week-8)
 - 09‐Ss -- [Title of homework](your repo link)
 - 10‐jerry -- [Title of homework](your repo link)
 - 11‐AC -- [week08](https://github.com/annac777/molab-2025-09-AC/tree/main/week08)
