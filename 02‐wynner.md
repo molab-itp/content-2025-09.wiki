@@ -110,3 +110,11 @@ Week 5
 -------
 
 When I added the @AppStorage page to my app, one challenge I faced was figuring out how to integrate it with my existing navigation and environment setup without breaking the audio manager. I also realized that using the same storage keys from the example caused my data to overlap with older projects, so I changed them to unique names like "ta_username" and "ta_score". Another issue was that the live preview kept crashing until I ran the app directly on the simulator, since @AppStorage needs a proper runtime environment. I also had a small bug where my TextField didn’t update because I forgot to use the $ binding syntax. ChatGPT helped me understand how @AppStorage connects to UserDefaults and guided me through debugging these errors.
+
+----------------------------------------------------------------------
+
+week 8
+-------
+When I began this project, I wanted to make something more than a regular filter camera (the code example provided in class), so instead, I wanted to create an interactive, expressive experience that visualizes movement as a sort of digital painting. That’s how the idea for the Interactive PaintCam came about. I was really inspired by the concept of translating motion into visual texture, so I built on the CaptureRecorder example and modified it to detect frame-by-frame differences, using that as a measure of motion. The more I moved, the larger and bolder the “brushstrokes” became through Core Image filters like CIPixellate and CICrystallize. It made the camera feel like a paintbrush that responds directly to presence and movement.
+
+There were definitely challenges along the way. First, Xcode kept throwing signing and permission errors; I had to debug missing imports and issues with `ObservableObject` by adding Combine, fixing data bindings. The biggest struggle, though, was to get the real-time filters to process smoothly while recording. By understanding how Core Image pipelines interact with AVFoundation took some trial and error. Through a lot of testing, I finally got the app to record video with live motion-reactive effects. 
