@@ -113,7 +113,31 @@ When I added the @AppStorage page to my app, one challenge I faced was figuring 
 
 ----------------------------------------------------------------------
 
-week 8
+Week 7
+--------
+ExpressionFilter App Documentation
+I started by studying how FaceMeshApp tracked facial features using ARSCNViewDelegate and how InstafilterApp processed images through CIFilter. I then combined these into a single structure:
+1. ARFaceMeshView.swift: handles ARKit face tracking
+2. ContentView.swift: manages photo imports and filters
+3. ExpressionFilterApp.swift: app entry point
+Using UIViewRepresentable, I bridged ARKit with SwiftUI so expression intensity could update live. Each expression (smile, cheek puff, brow raise) was turned into a numerical value that controlled filter parameters like intensity and scale.
+
+I was happy with how smoothly the face mesh and filter system worked together once everything was linked. The facial expressions updated in real time, and the filters responded visually in both the AR view and photo mode. The integration of sharing and saving features also worked nicely.
+Some issues I ran into:
+1. Type Conversion Error: ARKit’s blend shapes returned Decimal values. I fixed it by switching to .doubleValue for safe conversion to CGFloat.
+2. Simulator Limitations: ARKit requires a TrueDepth camera, so I had to test on my physical iPhone.
+3. Deployment Target Error: Lowering the target to iOS 18.0 fixed version conflicts.
+4. Privacy Crash: The app initially crashed because Info.plist lacked required keys. Adding the following solved it:
+NSCameraUsageDescription
+NSPhotoLibraryUsageDescription
+NSPhotoLibraryAddUsageDescription
+I liked how this project turned body movement into a design input. Instead of sliders or buttons, expression became the control. It also helped me understand the relationship between SwiftUI, UIKit, and ARKit better. Debugging felt like part of the creative process, and I learned how technical precision supports expressive interactivity.
+
+----------------------------------------------------------------------
+
+
+
+Week 8
 -------
 When I began this project, I wanted to make something more than a regular filter camera (the code example provided in class), so instead, I wanted to create an interactive, expressive experience that visualizes movement as a sort of digital painting. That’s how the idea for the Interactive PaintCam came about. I was really inspired by the concept of translating motion into visual texture, so I built on the CaptureRecorder example and modified it to detect frame-by-frame differences, using that as a measure of motion. The more I moved, the larger and bolder the “brushstrokes” became through Core Image filters like CIPixellate and CICrystallize. It made the camera feel like a paintbrush that responds directly to presence and movement.
 
