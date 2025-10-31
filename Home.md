@@ -33,7 +33,7 @@ Welcome to the content-2025-09 wiki!
 
 - nickname -- [Title of homework](Link to your homework repo molab-2025-09-nickname/week07)
 - 01‐oleks4ndr -- [RestTimer v1.2](https://github.com/oleks4ndr/molab-2025-09-oleks4ndr/tree/main/Week07)
-- 02‐wynner -- [week 7](https://github.com/anna-wynn/molab-2025-09-wynner/tree/main/ExpressionFilterApp)
+- 02‐wynner -- [week 7](https://github.com/anna-wynn/molab-2025-09-wynner/tree/main/week%207)
 - 03‐maiigg -- [edit&Save](https://github.com/maiigg/molab-2025-09-maiigg/tree/main/week7/hw7Mai)
 - 04‐audrrrrrrrey -- [week 7: ar drawing app](https://github.com/audrrrrrrrey/molab-2025-09-audrrrrrrrey/tree/main/week%207/07%20photo%20manipulation%20and%20arkit)
 - 05‐rvbylee -- [Title of homework](your repo link)
