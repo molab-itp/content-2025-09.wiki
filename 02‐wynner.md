@@ -113,6 +113,16 @@ When I added the @AppStorage page to my app, one challenge I faced was figuring 
 
 ----------------------------------------------------------------------
 
+Week 6
+-------
+
+For my TimeAudio app, I wanted to create something that combines both time-based interaction and audio playback. The app has three main pages: a live clock with a countdown timer, a soundboard for playing looping audio tracks, and a new settings page that uses @AppStorage to save data across sessions. I structured the app using multiple SwiftUI views and an AudioManager class that controls playback through environment injection. The clock page uses a timer that updates every second, while the soundboard lets me play, pause, and adjust volume. The new AppStorage page tracks things like username, score, and a sound toggle that persist even after closing the app.
+
+Throughout the process, I learned a lot about how SwiftUI handles data flow and state management between views. Some of the main challenges included debugging missing imports, fixing environment scope issues, and understanding how @AppStorage interacts with UserDefaults. I also had help from ChatGPT while structuring the files and resolving syntax errors, which made the process less confusing. Overall, this project helped me strengthen my understanding of SwiftUI architecture and how to make an app feel cohesive across multiple features and pages.
+
+----------------------------------------------------------------------
+
+
 Week 7
 --------
 ExpressionFilter App Documentation
