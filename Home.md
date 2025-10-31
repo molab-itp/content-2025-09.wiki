@@ -13,7 +13,7 @@ Welcome to the content-2025-09 wiki!
 - 03‐maiigg -- [Old Filter Gallery](https://github.com/maiigg/molab-2025-09-maiigg/tree/main/week8/hw8Mai)
 - 04‐audrrrrrrrey -- [Title of homework](your repo link)
 - 05‐rvbylee -- [Title of homework](your repo link)
-- 06‐Lizzzz56 -- [Title of homework](your repo link)
+- 06‐Lizzzz56 -- [Playful Player](https://github.com/Lkxxxxin56/molab-2025-09-lizzzz/tree/main/Week8/Playful%20Player/Playful%20Player)
 - 07‐aninaninnannin -- [Title of homework](your repo link)
 - 08‐NekoHime -- [Title of homework](your repo link)
 - 09‐Ss -- [Title of homework](your repo link)
