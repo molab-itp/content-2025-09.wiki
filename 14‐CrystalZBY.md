@@ -9,10 +9,6 @@
 * Astrology: click and see which star in which house & position means what
 * Bakery app (maybe??): helping a friend to build a menu app for his bakery; current website: https://www.breadeuphoria.org/
 
-## References
-* 
-
-
 # Weekly
 ### Wk 08: Starting Final Project
 * [Final Project idea](https://wp.nyu.edu/crystalz/2025/10/24/final-project/)
