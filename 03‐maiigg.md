@@ -57,3 +57,6 @@
 * It took a lot of tweaking and deciding what needed to be tweaked and where, along with where to add new methods, but once I had everything I needed, doing the formating and everything was more self-explanatory. 
 * For debugging, I did use chatgpt for the errors when my app kept crashing because of permission issues, so I made it lead me through the process of adding all the permissions necessary. 
 
+
+**Week9** 
+* Attempted an hour of FireCards, received so many errors that I couldn't understand, so I switched to MakeItSo which had a much more understandable tutorial. 
