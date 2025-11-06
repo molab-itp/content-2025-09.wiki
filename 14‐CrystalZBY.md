@@ -3,7 +3,7 @@
 ## Proposal
 * [Final Project proposal](https://wp.nyu.edu/crystalz/2025/10/24/final-project/)
 * To-dos for final project:
-1. mood tracking: saving data (chosen mood) in JSON --> done
+1. mood tracking: saving data (chosen mood) in JSON --> done [Mood Tracker](https://github.com/CrystalZBY/MoLab-202509-CrystalZBY/tree/main/Final%20Project/Mood%20Tracker)
 2. mood tracking: free journaling in JSON
 3. mood tracking: audio in JSON
 4. canvas drawing
