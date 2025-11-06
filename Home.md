@@ -20,7 +20,7 @@ Welcome to the content-2025-09 wiki!
 - 10‐jerry -- [Title of homework](your repo link)
 - 11‐AC -- [Title of homework](your repo link)
 - 12‐stellacwx -- [Title of homework](your repo link)
-- 13‐ymy1806 -- [Title of homework](your repo link)
+- 13‐ymy1806 -- [Week 9](https://github.com/brendaayang/molab-2025-09-ymy1806/tree/main/Week%209)
 - 14‐CrystalZBY -- [Title of homework](your repo link)
 - 15‐Yuzhao -- [Title of homework](your repo link)
 
