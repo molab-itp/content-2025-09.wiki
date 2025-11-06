@@ -10,8 +10,21 @@
 * Bakery app (maybe??): helping a friend to build a menu app for his bakery; current website: https://www.breadeuphoria.org/
 
 # Weekly
+### Wk 09: Continuing Final Project
+* [Final Project proposal](https://wp.nyu.edu/crystalz/2025/10/24/final-project/)
+* To-dos for final project:
+1. mood tracking: saving data (chosen mood) in JSON --> done
+2. mood tracking: free journaling in JSON
+3. mood tracking: audio in JSON
+4. canvas drawing
+5. real-time monitoring heartbeat: [HealthKit](https://developer.apple.com/documentation/HealthKit)
+    1. simple app on Watch: “Hello, world”
+    2. firebase
+    * [Exploring New Data Representations in HealthKit](https://developer.apple.com/videos/play/wwdc2019/218/)
+    * [HeartDog](https://developer.apple.com/documentation/healthkit/reading-and-writing-healthkit-series-data): Reading and Writing HealthKit Series Data
+6. heartbeat: animation?
+
 ### Wk 08: Starting Final Project
-* [Final Project idea](https://wp.nyu.edu/crystalz/2025/10/24/final-project/)
 * [wk08](https://github.com/CrystalZBY/MoLab-202509-CrystalZBY/tree/main/Wk08/wk08)
 * Working on storing a mood selection app that can store data to JSON. Mood selection will be the first part of the final project. App works successfully. Still confused about using JSON.
 
