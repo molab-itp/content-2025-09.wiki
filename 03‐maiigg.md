@@ -62,3 +62,6 @@
 * Attempted an hour of FireCards, received so many errors that I couldn't understand, so I switched to MakeItSo which had a much more understandable tutorial. 
 * 4 hours on MakeItSo, everything worked out until the end of Chapter 3 when it came to actually connecting it to FireBase 
 *1 hour trying to get MakeItSo to even load on the app with Firebase, not working still 
+* image of the error I came across the most, eventually went away after some tweaking but THEN it would still not work even with no errors...
+<img width="450" height="300" alt="Screenshot 2025-11-05 at 16 04 48" src="https://github.com/user-attachments/assets/7205144f-b2e4-42ce-b0d9-6333c2988e70" />
+
