@@ -22,8 +22,12 @@ I spent about 9 hours creating a virtual pantry app for this week, building off 
 
 ## Week06
 [Week06 Homework Comments](https://github.com/stellacwx/molab-2025-09-stellacwx/blob/main/Week06/Week06_HomeworkComments.md)
-This week, I continued working on the pantry app I had created last week, changing the item storage from AppStorage to JSON.
+This week, I continued working on the pantry app I had created last week, changing the item storage from AppStorage to JSON. This change was a bit difficult but made storing the data for each pantry item much easier to store and retrieve.
 
 ## Week07
 [Week07 Homework Comments](https://github.com/stellacwx/molab-2025-09-stellacwx/blob/main/Week07/Week07_HomeworkComments.md)
-This week I created a journal that can add and delete entries, using the PhotoPicker.
+This week, I created a journal that can add and delete entries, using the PhotoPicker. Each entry includes a photo, an emotion, the date and time, and some other notes the user might want to add. The entries are stored in a layout that looks like a photo gallery, and tapping on each photo brings up the related entry. With more time, I want to add the ability to edit entries.
+
+## Week08
+[Week08 Homework Comments](https://github.com/stellacwx/molab-2025-09-stellacwx/blob/main/Week08/Week08_HomeworkComments.md)
+This week, I adapted the CaptureRecorder demo project to create my own filters. Referencing the Core Image Filter Reference, I experimented with different filter options and adjusted their features to end up with a few filters that I was happy with.
