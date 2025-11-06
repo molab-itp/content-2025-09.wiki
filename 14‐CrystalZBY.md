@@ -1,4 +1,4 @@
-# Final Project - [Doodle]
+# Final Project - [Doodle](https://github.com/CrystalZBY/MoLab-202509-CrystalZBY/tree/main/Doodle)
 ## Proposal
 * [Final Project proposal](https://wp.nyu.edu/crystalz/2025/10/24/final-project/)
 * To-dos for final project:
