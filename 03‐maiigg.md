@@ -61,3 +61,4 @@
 **Week9** 
 * Attempted an hour of FireCards, received so many errors that I couldn't understand, so I switched to MakeItSo which had a much more understandable tutorial. 
 * 4 hours on MakeItSo, everything worked out until the end of Chapter 3 when it came to actually connecting it to FireBase 
+*1 hour trying to get MakeItSo to even load on the app with Firebase, not working still 
