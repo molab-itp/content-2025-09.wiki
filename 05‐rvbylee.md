@@ -35,7 +35,8 @@ This week, I created an app that extracts and displays the dominant colors from 
 ## Week08
 [Week08 Homework Comments]()
 
-
 ## Week09
 [Week09 Homework Comments]()  
-## Week10 [Week10 Homework Comments]()
+
+## Week10 
+[Week10 Homework Comments]()
