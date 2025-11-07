@@ -59,6 +59,7 @@
 
 
 **Week9** 
+*FOR MY FINAL: I want to work on a personal archive of all the historical pieces of clothing I am aware of, making them easily accessible to me whenever I need them. I want it to basically be like how museums have their collections but consolidated. utilizing some of the JSON examples, and my own ways of sorting each article of clothing (likely by date and region), I really want this to be useful for me after this class.
 * Attempted an hour of FireCards, received so many errors that I couldn't understand, so I switched to MakeItSo which had a much more understandable tutorial. 
 * 4 hours on MakeItSo, everything worked out until the end of Chapter 3 when it came to actually connecting it to FireBase 
 *1 hour trying to get MakeItSo to even load on the app with Firebase, not working still 
