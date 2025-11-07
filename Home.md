@@ -84,7 +84,7 @@ Welcome to the content-2025-09 wiki!
 - 02‐wynner -- [week 6](https://github.com/anna-wynn/molab-2025-09-wynner/tree/main/TimeAudio/TimeAudio)
 - 03‐maiigg -- [Simple Archive](https://github.com/maiigg/molab-2025-09-maiigg/tree/main/week6/hw6Mai)
 - 04‐audrrrrrrrey -- [week 6: music player with app storage and audio recording](https://github.com/audrrrrrrrey/molab-2025-09-audrrrrrrrey/tree/main/week%206/06%20saving%20data)
-- 05‐rvbylee -- [Title of homework](your repo link)
+- 05‐rvbylee -- [Week 6 Bloom](https://github.com/rvbylee/molab-2025-09-rvbylee/tree/main/Week%206)
 - 06‐Lizzzz56 -- [Wavelength Game 2](https://github.com/Lkxxxxin56/molab-2025-09-lizzzz/tree/main/Week6/Wavelength%20Mobile%20Game)
 - 07‐aninaninnannin -- [Title of homework](your repo link)
 - 08‐NekoHime -- [Cat Sphere Balance](https://github.com/SamMao0125/molab-2025-09-nekohime/tree/main/Week-6)
