@@ -13,7 +13,7 @@ Welcome to the content-2025-09 wiki!
 - 03‐maiigg -- [MakeItSo Attempt - not working bc of firebase](https://github.com/maiigg/molab-2025-09-maiigg/tree/main/week9)
 - 04‐audrrrrrrrey -- [09 attempt at hand pose detection](https://github.com/audrrrrrrrey/molab-2025-09-audrrrrrrrey/tree/main/week%207%2C%208%2C%209/07%20photo%20manipulation%20and%20arkit)
 - 05‐rvbylee -- [Title of homework](your repo link)
-- 06‐Lizzzz56 -- [Title of homework](your repo link)
+- 06‐Lizzzz56 -- [Wavelength Mobile Game - newest version](https://github.com/Lkxxxxin56/molab-2025-09-lizzzz/tree/main/Wavelength%20Mobile%20Game)
 - 07‐aninaninnannin -- [Star citizen hanger manager](https://github.com/aninaninnannin/molab-2025-09-aninaninnannin/tree/main/week9)
 - 08‐NekoHime -- [Title of homework](your repo link)
 - 09‐Ss -- [Title of homework](your repo link)
