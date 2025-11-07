@@ -1,6 +1,13 @@
 - [repo](https://github.com/oleks4ndr/molab-2025-09-oleks4ndr)
 # Weekly Updates
 
+## Week08
+- **Progress**: I finally added sound, which also came with haptics to my Timer application. Starting looking into how to get notifications working and specifically the new feature introduced on newer iOS versions the "live actions" which can be updated dynamically. Starting to brainstorm ideas for final project
+
+- **Problems**: No big problems but I am starting to look into how to properly structure a Swift application, namely using the MVVM architecture. Still need to read more about it but seems similar not too difficult. Also starting looking into Swift concurrency... the concepts I mainly understand but it will take some time getting used to the syntax. 
+
+- **Plans**: I will pause my work on the Timer app to start working on my final application for next week. Will come back to timer to add notifications hopefully pretty soon.
+
 ## Week07
 - **Progress**: This week, I worked on adding new features to my application. I added a page where users can create progress logs, including an image and a description. I also improved the timer configuration menu to look like the native Apple timer picker. I added a better color scheme handling system, and limited users' ability to choose any color to only picking a theme (because not all colors work well in contrast). Overall, I am happy with the progress so far. 
 
