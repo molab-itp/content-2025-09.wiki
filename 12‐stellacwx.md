@@ -31,3 +31,6 @@ This week, I created a journal that can add and delete entries, using the PhotoP
 ## Week08
 [Week08 Homework Comments](https://github.com/stellacwx/molab-2025-09-stellacwx/blob/main/Week08/Week08_HomeworkComments.md)
 This week, I adapted the CaptureRecorder demo project to create my own filters. Referencing the Core Image Filter Reference, I experimented with different filter options and adjusted their features to end up with a few filters that I was happy with.
+
+## Week09
+[Week09 Homework Comments](https://github.com/stellacwx/molab-2025-09-stellacwx/blob/main/Week09/Week09_HomeworkComments.md)
