@@ -1,6 +1,13 @@
 - [repo](https://github.com/oleks4ndr/molab-2025-09-oleks4ndr)
 # Weekly Updates
 
+## Week09:
+- **Progress**: I began working on my final project. Before even starting to code, I first had to plan it all out. I created a detailed wireframe and app flow diagram, (see in repo). After designing the UI and figuring out the business logic, I began diving deeper into Firebase services, specifically authentication. After setting up my projects folder structure, I started writing out some basic models following both the Firebase documentation and Youtube tutorials on how to get auth set up in my application. Nearly there!
+
+- **Problems**: The biggest problem I have faced when trying to implement Firebase auth was not having a reliable model to base my code from. There are good and straightforward Youtube tutorials (thank you [Swiftful Thinking](https://www.youtube.com/watch?v=4FAuU5Ev-5Y&list=PLwvDm4Vfkdphl8ly0oi0aHx0v2B7UvDK0&index=3)), but the examples shown there are specifically 'demo' examples. I would like to know the actual best practices for implementing features now since I would like to eventually publish the app to the App Store.
+
+- **Plans**: I will keep looking into proper Auth layout. Overall the authentication is nearly done. I have implemented most functions that I think I will need, but they still probably need adjustments. Need to look more into how Firestore works (can I make schemas?).
+
 ## Week08
 - **Progress**: I finally added sound, which also came with haptics to my Timer application. Starting looking into how to get notifications working and specifically the new feature introduced on newer iOS versions the "live actions" which can be updated dynamically. Starting to brainstorm ideas for final project
 
