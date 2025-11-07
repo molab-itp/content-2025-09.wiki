@@ -2,7 +2,8 @@
 [Doodle](https://github.com/CrystalZBY/MoLab-202509-CrystalZBY/tree/main/Doodle) (in progress...)
 ## Proposal
 * [Final Project proposal](https://wp.nyu.edu/crystalz/2025/10/24/final-project/)
-* To-dos for final project:
+
+## Breakdown
 1. mood tracking
     1. saving data (chosen mood) in JSON --> done [Mood Tracker](https://github.com/CrystalZBY/MoLab-202509-CrystalZBY/tree/main/Final%20Project/Mood%20Tracker)
     2.free journaling in JSON
@@ -15,6 +16,16 @@
     * [HeartDog](https://developer.apple.com/documentation/healthkit/reading-and-writing-healthkit-series-data): Reading and Writing HealthKit Series Data
 3. heartbeat: animation (if I have time)
 4. drawing collaboration: inspiration from [Collaborative Drawing App](https://www.youtube.com/watch?v=Y9Zf1rR4UB8)
+
+## Resources
+### Doodle Canvas
+* [Drawing App:](https://www.youtube.com/watch?v=P0OdY9MVu_g): can only adjust thickness and limited color
+* [Collaborative Drawing App](https://www.youtube.com/watch?v=Y9Zf1rR4UB8): very fun!! no source code, only tutorial --> shared vulnerability
+
+### Heartbeat tracker
+* [Exploring New Data Representations in HealthKit](https://developer.apple.com/videos/play/wwdc2019/218/)
+* [HeartDog](https://developer.apple.com/documentation/healthkit/reading-and-writing-healthkit-series-data): Reading and Writing HealthKit Series Data
+* [Near Real-time Heart rate reading and writing project from apple watch](https://stackoverflow.com/questions/35039742/ios-get-heart-rate-from-apple-watch-in-near-real-time)
 
 ## Ideas
 * How to take care of plant: scan plant & document, notification of watering, weather a specific part of room has suitable lighting
