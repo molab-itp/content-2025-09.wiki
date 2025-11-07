@@ -14,7 +14,7 @@ Welcome to the content-2025-09 wiki!
 - 04‐audrrrrrrrey -- [Title of homework](your repo link)
 - 05‐rvbylee -- [Title of homework](your repo link)
 - 06‐Lizzzz56 -- [Title of homework](your repo link)
-- 07‐aninaninnannin -- [Title of homework](your repo link)
+- 07‐aninaninnannin -- [Star citizen hanger manager](https://github.com/aninaninnannin/molab-2025-09-aninaninnannin/tree/main/week9)
 - 08‐NekoHime -- [Title of homework](your repo link)
 - 09‐Ss -- [Title of homework](your repo link)
 - 10‐jerry -- [Title of homework](your repo link)
