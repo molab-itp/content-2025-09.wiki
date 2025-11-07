@@ -45,3 +45,9 @@ This week, I also started learning about animation-related code, and I plan to c
 Week7
 
 This week’s assignment was based on the example project, Instafilter. I modified it by adding different visual effects, and the whole process didn’t present any major difficulties. This week, I continued studying animations and started exploring how to turn images into 3D models. For my final project, I want to create a system where users can first edit an image and then generate a 3D model based on it. I think this will be a big challenge for me, but I’ve decided to start learning about it now.
+
+Week 8
+Still stuck
+
+Week 9
+I go through the whole tutorial and follow the instructions on it, but it still makes me a little bit confused. I think I should spend more time to totally understand it, and I don't know why even i follow each step and promise the code are same, it still can not run.
