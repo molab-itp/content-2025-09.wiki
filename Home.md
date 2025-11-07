@@ -15,7 +15,7 @@ Welcome to the content-2025-09 wiki!
 - 05‐rvbylee -- [Title of homework](your repo link)
 - 06‐Lizzzz56 -- [Wavelength Mobile Game - newest version](https://github.com/Lkxxxxin56/molab-2025-09-lizzzz/tree/main/Wavelength%20Mobile%20Game)
 - 07‐aninaninnannin -- [Star citizen hanger manager](https://github.com/aninaninnannin/molab-2025-09-aninaninnannin/tree/main/week9)
-- 08‐NekoHime -- [Title of homework](your repo link)
+- 08‐NekoHime -- [MeowLobby](https://github.com/SamMao0125/molab-2025-09-nekohime/tree/main/Week-9)
 - 09‐Ss -- [Title of homework](your repo link)
 - 10‐jerry -- [Week09](https://github.com/jerryisjenny/molab-2025-09-jerry/tree/main/Week09/starter)
 - 11‐AC -- [week09](https://github.com/annac777/molab-2025-09-AC/tree/main/week09)
