@@ -18,11 +18,12 @@
 4. drawing collaboration: inspiration from [Collaborative Drawing App](https://www.youtube.com/watch?v=Y9Zf1rR4UB8)
 
 ## Resources
-### Doodle Canvas
+### Doodle Canvas: [PencilKit](https://developer.apple.com/documentation/pencilkit)
+* [Drawing with PencilKit](https://developer.apple.com/documentation/PencilKit/drawing-with-pencilkit): sample code
 * [Drawing App:](https://www.youtube.com/watch?v=P0OdY9MVu_g): can only adjust thickness and limited color
 * [Collaborative Drawing App](https://www.youtube.com/watch?v=Y9Zf1rR4UB8): very fun!! no source code, only tutorial --> shared vulnerability
 
-### Heartbeat tracker
+### Heartbeat tracker: [HealthKit](https://developer.apple.com/documentation/HealthKit)
 * [Exploring New Data Representations in HealthKit](https://developer.apple.com/videos/play/wwdc2019/218/)
 * [HeartDog](https://developer.apple.com/documentation/healthkit/reading-and-writing-healthkit-series-data): Reading and Writing HealthKit Series Data
 * [Near Real-time Heart rate reading and writing project from apple watch](https://stackoverflow.com/questions/35039742/ios-get-heart-rate-from-apple-watch-in-near-real-time)
