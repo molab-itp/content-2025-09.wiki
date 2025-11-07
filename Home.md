@@ -8,7 +8,7 @@ Welcome to the content-2025-09 wiki!
 **Homework Links**
 
 - nickname -- [Title of homework](Link to your homework repo molab-2025-09-nickname/week09)
-- 01‐oleks4ndr -- [Title of homework](your repo link)
+- 01‐oleks4ndr -- [Final Project Start (private repo)](https://github.com/oleks4ndr/connectly-ios)
 - 02‐wynner -- [Title of homework](your repo link)
 - 03‐maiigg -- [MakeItSo Attempt - not working bc of firebase](https://github.com/maiigg/molab-2025-09-maiigg/tree/main/week9)
 - 04‐audrrrrrrrey -- [09 attempt at hand pose detection](https://github.com/audrrrrrrrey/molab-2025-09-audrrrrrrrey/tree/main/week%207%2C%208%2C%209/07%20photo%20manipulation%20and%20arkit)
