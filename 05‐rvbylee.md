@@ -1,6 +1,5 @@
 - [repo](https://github.com/rvbylee/molab-2025-09-rvbylee)
 # weekly 
-Google Maps
 
 ## Week01
 [Week01 Homework Comments](https://github.com/rvbylee/molab-2025-09-rvbylee/tree/main/Week%201)
