@@ -3,16 +3,18 @@
 ## Proposal
 * [Final Project proposal](https://wp.nyu.edu/crystalz/2025/10/24/final-project/)
 * To-dos for final project:
-1. mood tracking: saving data (chosen mood) in JSON --> done [Mood Tracker](https://github.com/CrystalZBY/MoLab-202509-CrystalZBY/tree/main/Final%20Project/Mood%20Tracker)
-2. mood tracking: free journaling in JSON
-3. mood tracking: audio in JSON
-4. canvas drawing
-5. real-time monitoring heartbeat: [HealthKit](https://developer.apple.com/documentation/HealthKit)
+1. mood tracking
+    1. saving data (chosen mood) in JSON --> done [Mood Tracker](https://github.com/CrystalZBY/MoLab-202509-CrystalZBY/tree/main/Final%20Project/Mood%20Tracker)
+    2.free journaling in JSON
+    3. audio in JSON
+2. doodle canvas: [PencilKit](https://developer.apple.com/documentation/pencilkit)
+3. real-time monitoring heartbeat: [HealthKit](https://developer.apple.com/documentation/HealthKit)
     1. simple app on Watch: “Hello, world”
     2. firebase
     * [Exploring New Data Representations in HealthKit](https://developer.apple.com/videos/play/wwdc2019/218/)
     * [HeartDog](https://developer.apple.com/documentation/healthkit/reading-and-writing-healthkit-series-data): Reading and Writing HealthKit Series Data
-6. heartbeat: animation?
+3. heartbeat: animation (if I have time)
+4. drawing collaboration: inspiration from [Collaborative Drawing App](https://www.youtube.com/watch?v=Y9Zf1rR4UB8)
 
 ## Ideas
 * How to take care of plant: scan plant & document, notification of watering, weather a specific part of room has suitable lighting
