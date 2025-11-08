@@ -34,7 +34,7 @@ This week, I created an app that extracts and displays the dominant colors from 
 
 ## Week08
 [Week08 Homework](https://github.com/rvbylee/molab-2025-09-rvbylee/tree/main/Week%208)
-I built a simple photo manipulation app that lets you pick an image, tweak saturation, and apply basic filters (Sepia, Noir, Vignette), then save the result. For selection a small Core Image pipeline (CIColorControls and optional filter), and a single render pass with CIContext to produce both a SwiftUI Image (for display) and a UIImage (for saving). The UI stayed intentionally minimal—a segmented control for filters, sliders for parameters. The difficult part was getting the processing loop to feel responsive without overcomplicating state so once I separated the “source” (inputUIImage) from the “result” (outputUIImage/Image) and always re built from the source the logic clicked.
+I built a simple photo manipulation app that lets you pick an image, tweak saturation, and apply basic filters (Sepia, Noir, Vignette), then save the result. For selection a small Core Image pipeline (CIColorControls and optional filter), and a single render pass with CIContext to produce both a SwiftUI Image (for display) and a UIImage (for saving). The UI stayed intentionally minimal—a segmented control for filters, sliders for parameters. The hardest part was managing state so edits updated smoothly but once I separated the original image from the processed one, it worked.
 
 ## Week09
 [Week09 Homework]()  
