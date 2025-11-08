@@ -33,7 +33,8 @@ This week I built an app called bloom and I wanted it to be a task managing app 
 This week, I created an app that extracts and displays the dominant colors from any photo. The idea was to connect visual creativity with code that turns an image into a simple color palette. I spent most of my time learning how to work with PhotosPicker, UIImage and Core Graphics to process pixel data. It was challenging at first because I had to figure out how to analyze and cluster similar colors efficiently, but I eventually solved it by reducing color precision and counting pixel frequencies. I also added a feature to save the palette as a strip image to Photos, which taught me how to use ImageRenderer for exporting SwiftUI views.
 
 ## Week08
-[Week08 Homework]()
+[Week08 Homework](https://github.com/rvbylee/molab-2025-09-rvbylee/tree/main/Week%208)
+I built a simple photo manipulation app that lets you pick an image, tweak saturation, and apply basic filters (Sepia, Noir, Vignette), then save the result. For selection a small Core Image pipeline (CIColorControls and optional filter), and a single render pass with CIContext to produce both a SwiftUI Image (for display) and a UIImage (for saving). The UI stayed intentionally minimal—a segmented control for filters, sliders for parameters. The difficult part was getting the processing loop to feel responsive without overcomplicating state so once I separated the “source” (inputUIImage) from the “result” (outputUIImage/Image) and always re built from the source the logic clicked.
 
 ## Week09
 [Week09 Homework]()  
