@@ -76,6 +76,9 @@
 
 ### Features 
 
+* 
+* Search Filtering System where the user can narrow down search results 
+
 ### Goals
 ### Working Timeline 
 * Week 11
