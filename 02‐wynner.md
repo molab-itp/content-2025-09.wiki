@@ -152,3 +152,29 @@ Week 8
 When I began this project, I wanted to make something more than a regular filter camera (the code example provided in class), so instead, I wanted to create an interactive, expressive experience that visualizes movement as a sort of digital painting. That’s how the idea for the Interactive PaintCam came about. I was really inspired by the concept of translating motion into visual texture, so I built on the CaptureRecorder example and modified it to detect frame-by-frame differences, using that as a measure of motion. The more I moved, the larger and bolder the “brushstrokes” became through Core Image filters like CIPixellate and CICrystallize. It made the camera feel like a paintbrush that responds directly to presence and movement.
 
 There were definitely challenges along the way. First, Xcode kept throwing signing and permission errors; I had to debug missing imports and issues with `ObservableObject` by adding Combine, fixing data bindings. The biggest struggle, though, was to get the real-time filters to process smoothly while recording. By understanding how Core Image pipelines interact with AVFoundation took some trial and error. Through a lot of testing, I finally got the app to record video with live motion-reactive effects. 
+
+----------------------------------------------------------------------
+
+
+Week 9 
+-------
+
+Final Project Ideation
+
+1. MindMeld - AI Emotional Companion
+- Gentle daily check-in that helps anyone notice patterns in their emotional state without feeling clinical. 
+- User speaks or types for 30-60 seconds, the app listens for tone/word cues (calm, stressed, excited) and then reflects that back as a 'mood flower' plus a one-sentence insight.
+- two inputs: voice + text
+- for voice: record locally with AVAudioSession, transcribe with Whisper (API to start, the. consider on-device) and run lightweight sentiment/emotion classifier (either small CoreML classifier on the transcriopt or simple API sentiment while I prototype)
+- Mapping scores to visuals and store entries locally with Core Data. 
+- V1 features include: record, analyze, mood flower + note, history timeline with weekly trends
+ 
+
+2. ClearVoice - Real-time Speech Aid
+- supportive practice tool for clearer, calmer speech
+- useful for interviews, presentations, or language learning
+- gives actionable feedback and a friendly readasbility suggestion for a sentence I'm about to say
+- while I speak, I stream audio frames and either do a low-latency on-device metrics 
+- run lightweight detectors
+
+
