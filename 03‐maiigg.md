@@ -1,19 +1,19 @@
 # repo
 - [repo](https://github.com/maiigg/molab-2025-09-maiigg)
 # weekly
-**Week 1**
+## Week 1
 
 *  4 Hours of 100 Days of Swift (Days 1-7)
    * familiar with all these content from experience in other languages 
 *  3 Hours on HW1 Coding Assignment, getting used to swift for loops and declaring variables
 
-**Week 2**
+## Week 2
 
 *  3 Hours of 100 Days of Swift (Day 8-12) 
 * everything is relatively familiar aside from structs and access control  
 *  3-4 Hours for Week 2 Coding Assignment, learning how image creation works
 
-**Week 3** 
+## Week 3
 
 * Still a little confused about the difference between structs and classes, other than inheritance
 * 2 hrs of 100 Days of Swift(Day 12(review) - 14)  - CLASSES, PROTOCOLS,opaque return types, extensions, optionals
@@ -23,12 +23,12 @@
 *Part 2: 3 hrs of HW3, Created a screen of raining emojis, learned a new technique using timer to replicate a p5 animation style where I could change the speed to be very fast
 * took a long time to get the screen to do anything in the first place due to many many errors but I went through them one by one (e.g. syntax, wrong variables in the wrong places) 
 
-**WEEK 4** 
+## WEEK 4 
 
 *I decided to expand on last week's homework and try to add an audio aspect to it! Anytime you click/press on an emoji, a unique noise is made! While the project did not require adding too much extra code, it took me a very very long time to understand WHAT I needed to add or change in order to get the result I wanted. At first, I just added audio files into my resources and I kept getting errors because of naming conventions. I figured out the cleanest way to handle this issue was to make a dictionary with emojis and the audio's corresponding file names  
 *For the title page, I wanted to explore SwiftUI's customization of colors, fonts, etc.. I learned about the differences between HStack,VStack,and ZStack, which has helped so much in understanding what commands to put where. While there is no audio aspect in THIS page, it really helped me grasp the fundamentals of how the basic body of an app's appearance looks, and it was very much worth the time. 
 
-**WEEK 5** 
+## Week 5 
 
 * 4.5 Hours on HW5 Coding
 * I wanted to expand on the @APPSTORAGE example, and make an actual login page where multiple users can store their login info and new users can make new accounts, I am thinking about expanding on this for my final project, where it will be a personal portfolio where you can make your own portfolio to show off whatever work you please. For everyone to have their own personal page, logins are necessary.
@@ -36,19 +36,19 @@
 * @Environment is REQUIRED to be able to connect/access the changes in whatever sensor/lowlevel apple detectors 
 * @AppStorage - WILL SAVE THE VALUE EVEN IF APP CLOSED AND REOPENED 
 
-**Week 6** 
+## Week 6
 * 6 hours on homework
 * 3 hours on navigating the JSON code, learning and knowing how the code actually works 
 * 3 hours trying to do my own thing, which took longer than usual since I felt very uncomfortable with JSON 
 * For this homework, since I was absent last week, despite watching the zoom recording, the idea of JSON files was still very confusing, so I wanted my homework to rely on one of the JSON examples heavily so I could follow along and understand everything as I went through the code. I am glad I did this since transfering the usage from the example to my project made me go through all the code, and I had to UNDERSTAND how everything worked to know what to change.
 
-**Week 7** 
+## Week 7
 * so far: 3 hours on homework, working on combining filters together from InstaFilter project
 * next day: 2 more hours on HW, added the SAVE and Storage portion of my project, used chatgpt for debugging, still not sure how the placing of .environmentObject(Storage()) debugs or fixes things 
 * current issue: trying to explore other filters from CIFilter but hueAdjust does nothing
 * never figured this one out, so just stuck to the preset filters from InstaFilter
 
-**Week 8**
+## Week 8
 * 3 hours on the actual tweaking and coding
 * 1 hour to figure out the camera permissions and getting the live video to show up on the screen (ChatGPT used to debug permissions and such) 
 * I was inspired by Mac's old version of photobooth where it would show you a gallery of the possible filters and you could see them all at once. I took the basics of the CaptureRecorder code and tweaked it to instead have an array of videos, each with filtered versions of the live camera. 
@@ -58,7 +58,7 @@
 * For debugging, I did use chatgpt for the errors when my app kept crashing because of permission issues, so I made it lead me through the process of adding all the permissions necessary. 
 
 
-**Week9** 
+## Week9
 *FOR MY FINAL: I want to work on a personal archive of all the historical pieces of clothing I am aware of, making them easily accessible to me whenever I need them. I want it to basically be like how museums have their collections but consolidated. utilizing some of the JSON examples, and my own ways of sorting each article of clothing (likely by date and region), I really want this to be useful for me after this class.
 * Attempted an hour of FireCards, received so many errors that I couldn't understand, so I switched to MakeItSo which had a much more understandable tutorial. 
 * 4 hours on MakeItSo, everything worked out until the end of Chapter 3 when it came to actually connecting it to FireBase 
@@ -73,5 +73,11 @@
 * Image example: https://www.metmuseum.org/art/collection/search/107620 
 <img width="305" height="472" alt="Screenshot 2025-11-10 at 14 20 31" src="https://github.com/user-attachments/assets/2195398e-4ecd-428c-b711-0bc606a5a35d" />
 <img width="876" height="335" alt="Screenshot 2025-11-10 at 14 20 54" src="https://github.com/user-attachments/assets/35f2acff-0696-4732-bdee-5db3ef330335" />
-* 
+### Features 
+
+### Goals
+### Working Timeline 
+* Week 11
+* Week 12 
+* Week 13 
 
