@@ -73,6 +73,7 @@
 * Image example: https://www.metmuseum.org/art/collection/search/107620 
 <img width="305" height="472" alt="Screenshot 2025-11-10 at 14 20 31" src="https://github.com/user-attachments/assets/2195398e-4ecd-428c-b711-0bc606a5a35d" />
 <img width="876" height="335" alt="Screenshot 2025-11-10 at 14 20 54" src="https://github.com/user-attachments/assets/35f2acff-0696-4732-bdee-5db3ef330335" />
+
 ### Features 
 
 ### Goals
