@@ -66,8 +66,8 @@
 * image of the error I came across the most, eventually went away after some tweaking but THEN it would still not work even with no errors...
 <img width="450" height="300" alt="Screenshot 2025-11-05 at 16 04 48" src="https://github.com/user-attachments/assets/7205144f-b2e4-42ce-b0d9-6333c2988e70" />
 
-**Week 10 - Project Proposal - My Personal "Museum" Archive** 
-## Pitch
+## Week 10 - Project Proposal - My Personal "Museum" Archive
+### Pitch
 * For my final, I want to create an app that will personally assist me in my hobby of studying dress history, by having a quick, accessible searching algorithm where I can find any specific item and its information. I want to model it off of how museums have their online collections on their websites, where usually the item's image, date, color, origin, materials, and extra information are all listed (when known). 
 * Web Example: The Met's Advanced Collection Search https://www.metmuseum.org/art/collection/search 
 * Image example: https://www.metmuseum.org/art/collection/search/107620 
