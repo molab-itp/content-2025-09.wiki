@@ -76,6 +76,7 @@
 
 ### Features 
 
+* Want to relook at the JSONEditImage code, since i feel like that format will be of use, but don't want to copy the exact aesthetic/look of it, want to reference museum style if possible
 * Potentially multiple photos of the item you can swipe through in one listing
 * Search Filtering System where the user can narrow down search results, thinking about buttons or a survey-based search
 * Each listing will contain all the info I would want at short notice, can click into it from a gallery 
