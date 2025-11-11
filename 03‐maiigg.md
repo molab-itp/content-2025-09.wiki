@@ -76,12 +76,15 @@
 
 ### Features 
 
-* 
-* Search Filtering System where the user can narrow down search results 
+* Potentially multiple photos of the item you can swipe through in one listing
+* Search Filtering System where the user can narrow down search results, thinking about buttons or a survey-based search
+* Each listing will contain all the info I would want at short notice, can click into it from a gallery 
+* Scrollable gallery 
+* Home tab, search tab, full collection tab 
 
-### Goals
 ### Working Timeline 
-* Week 11
-* Week 12 
-* Week 13 
+* Week 11 - Construction of the Base aka creating the tabs, a gallery system for each listing's images AND for all the listings
+* Week 12 - the base search system (based on on filter), makes sure everything works - week 12 and 13 will probably take most of the time 
+* Week 13 - more complex search system (add more slowly and surely)
+* Week 14 - finishing touches, aesthetic stuff like colours,shapes, title page, smooth-running buttons/running filter, etc. 
 
