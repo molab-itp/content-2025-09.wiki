@@ -1,8 +1,42 @@
 # Final Project
-[Doodle](https://github.com/CrystalZBY/MoLab-202509-CrystalZBY/tree/main/Doodle) (in progress...)
+[Noted](https://github.com/CrystalZBY/MoLab-202509-CrystalZBY/tree/main/Final%20Project/Noted) (in progress...)
 ## Proposal
-* [Final Project proposal](https://wp.nyu.edu/crystalz/2025/10/24/final-project/)
+[Final Project proposal](https://wp.nyu.edu/crystalz/2025/10/24/final-project/)
 
+## Breakdown
+1. Preset self-care behaviors —> specific activities —> mood select —> free journaling: JSON
+2. Customize all selects
+    * High priority
+        * Specific activities of each preset self-care behaviors
+        * Mood select
+    * Low priority
+        * Self-care behaviors
+3. Data visualization (highlights & graphs) not sure how????
+    * High priority:
+        * History histogram
+        * Self-care behaviors + mood associations
+    * Low priority:
+        * Weekly, monthly, yearly data
+        * Insights
+4. Add/edit history entries
+5. Connection with HealthKit (Sleep, exercise, mindfulness data)
+
+## Timeline
+### 11/14
+* finish one preset self-care journal flow
+* Understand JSON
+### 11/21
+* Finish all preset self-care journal flows
+* Try customize selects
+* Start data visualization
+### 11/26
+* finish customize selects
+* Work on data visualization
+### 12/5: final presentation
+* Put all together
+* Try add/edit history entries
+
+# Previous Idea: Doodle
 ## Breakdown
 1. mood tracking
     1. saving data (chosen mood) in JSON --> done [Mood Tracker](https://github.com/CrystalZBY/MoLab-202509-CrystalZBY/tree/main/Final%20Project/Mood%20Tracker)
