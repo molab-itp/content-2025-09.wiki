@@ -19,4 +19,4 @@ CatEars Filter
 
 MeowLobby
 
-For the final project, my proposal is do make a more advanced / detailed cat ear filter, that not only allows for live cat ears, thus taking pictures, but also allows for me to upload my photos and receive a cat eared filtered photo, essentially combining a camera filter app and a photo app, tied together by my cat theme.
+For the final project, my proposal is do make a more advanced / detailed cat ear filter, that not only allows for live cat ears, thus taking pictures, but also allows for me to upload my photos and receive a cat eared filtered photo, essentially combining a camera filter app and a photo app, tied together by my cat theme. I will focus on prioritizing the cat ears filter, the live portion of the application, since this is a project building off of CatEars Filter. I am thinking of how i will expand upon it and have it evolve further, and I believe the following directions are suitable as end goals for this project: having more realistic / better rendered cat ears, more than just shapes and solid colors, incorporating more detailed gradients, be able to apply the filter to multiple faces at the same time.
