@@ -1,7 +1,14 @@
 - [repo](https://github.com/oleks4ndr/molab-2025-09-oleks4ndr)
 # Weekly Updates
 
-## Week09:
+## Week10
+- **Progress**: This week I focused on implementing the next step of my final project, which is the user profile creation. Thankfully, after lots of tutorials, documentation, and eventually giving up my financial info to google I was able to set up a working run of my app where users can authenticate and upload a profile picture to Firebase Storage.
+
+- **Problems**: Having already implemented authentication with Firebase, working with Firebase storage was pretty similar. However, I found it challenging to implement the view model for the profile page because I had to figure out how to compress the images to be under 1MB so I don't get charged and the whole concurrency model in Swift is still a bit fuzzy but I'm starting to figure it out more. I used Claude's Sonnet 4.5 model for helping me understand how to structure the flow of the app components and it did an amazing job explaining to me in detail how each component should work with each other what what I would need to implement to make it work. 
+
+-- **Plans**: See my plans in the final project [README](https://github.com/oleks4ndr/connectly-ios).
+
+## Week09
 - **Progress**: I began working on my final project. Before even starting to code, I first had to plan it all out. I created a detailed wireframe and app flow diagram, (see in repo). After designing the UI and figuring out the business logic, I began diving deeper into Firebase services, specifically authentication. After setting up my projects folder structure, I started writing out some basic models following both the Firebase documentation and Youtube tutorials on how to get auth set up in my application. Nearly there!
 
 - **Problems**: The biggest problem I have faced when trying to implement Firebase auth was not having a reliable model to base my code from. There are good and straightforward Youtube tutorials (thank you [Swiftful Thinking](https://www.youtube.com/watch?v=4FAuU5Ev-5Y&list=PLwvDm4Vfkdphl8ly0oi0aHx0v2B7UvDK0&index=3)), but the examples shown there are specifically 'demo' examples. I would like to know the actual best practices for implementing features now since I would like to eventually publish the app to the App Store.
