@@ -7,7 +7,7 @@ Welcome to the content-2025-09 wiki!
 
 **Homework Links**
 
-- nickname -- [Title of homework](Link to your homework repo molab-2025-09-nickname/week09)
+- nickname -- [Title of homework](Link to your homework repo molab-2025-09-nickname/week10)
 - 01‐oleks4ndr -- [Title of homework](your repo link)
 - 02‐wynner -- [Title of homework](your repo link)
 - 03‐maiigg -- [Title of homework](your repo link)
