@@ -177,4 +177,17 @@ Final Project Ideation
 - while I speak, I stream audio frames and either do a low-latency on-device metrics 
 - run lightweight detectors
 
+----------------------------------------------------------------------
+
+
+Week 10 / 11
+-------
+
+MindMeld is an iOS application intended to present users with a daily soft emotional check-in and give personalized insights without a clinical tone. The app provides support for both voice and text inputs, allowing users to speak or type for about 30–60 seconds. Using the power of sentiment and emotion analysis from services like AssemblyAI and MeaningCloud, MindMeld visualizes each user's emotional state as an animated "mood flower" with gentle reflections. Data is stored locally using Core Data, allowing users to review their emotional history and observe weekly trends over time.
+
+Currently, MindMeld is in its draft and prototype phase. Most key features have been implemented, including voice recording, text input, sentiment analysis, mood visualization, local storage, and basic user interface components. However, several technical issues remain to be addressed before the project will be production-ready. These challenges include the configuration of the Core Data model, such as manually creating entities and duplicate files; build errors raised because of file conflicts in Xcode; basic error handling with limited offline support; and secure API key management, where API keys are not stored securely. Resolving these issues and refining this implementation, especially the build and Core Data integration, are the top priorities for the next development steps.
+
+The roadmap for the project has several enhancements envisioned for the phases of work to come. Immediately, goals include stabilizing the build, improving data model recognition, testing across iOS devices, and general code clean-up. Short-term improvements include on-device transcription and a CoreML-based emotion classifier for improved privacy and offline processing, advanced mood flower visualizations, and increased data export options. Medium-term plans include upgrading the user experience with reminders, deeper analytics, and personalization features, while longer-term ambitions revolve around security, optimizing performance, overall testing, and preparation for App Store release. Longer-term, MindMeld will evolve into a fully privacy-focused, on-device emotional wellness companion that meets Apple's standards for privacy and local data processing.
+
+
 
