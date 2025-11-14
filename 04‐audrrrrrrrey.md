@@ -1,6 +1,9 @@
 - [repo](https://github.com/audrrrrrrrey/molab-2025-09-audrrrrrrrey)
 # MoLab Weekly Documentation
 
+## 8+ From Here On...
+Since I'm done with the grindy part of learning swift, weekly documentation will hereby exist solely in the READMEs of each weekly folder.
+
 ## 7 Started AR Drawing App Project
 With lots to learn in the process. Skimmed over gestures, DrawingKit, ARKit (just the camera), and got more familiar with nested views.
 
