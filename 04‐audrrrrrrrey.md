@@ -1,6 +1,16 @@
 - [repo](https://github.com/audrrrrrrrey/molab-2025-09-audrrrrrrrey)
 # MoLab Weekly Documentation
 
+## 10 Final Project Proposal
+My final proposal is creating a satisfying haptic toy that can be interacted with using various gestures. To make it satisfying, the load will be on creating beautiful visuals and haptics that feel good. I'll likely be skipping on sound, since I imagine this app being used in public, where the device would often be muted anyway. I'll split the work up like this...
+
+* Week 10 - Learn haptics, research
+* Week 11 - Learn sensors, build sensor tilt with ball
+* Week 12 - Create custom haptics, combine sensor with haptics
+* Week 13 - Create draggable visuals, polish, debug
+
+...with the bulk of the work being on the final week. The first two weeks will be focused on learning and experimenting, since I felt that during my attempts towards an AR app that I had not learned enough about Swift's structure before attempting a large project.
+
 ## 8+ From Here On...
 Since I'm done with the grindy part of learning swift, weekly documentation will hereby exist solely in the READMEs of each weekly folder.
 
