@@ -53,6 +53,7 @@ Week 9
 I go through the whole tutorial and follow the instructions on it, but it still makes me a little bit confused. I think I should spend more time to totally understand it, and I don't know why even i follow each step and promise the code are same, it still can not run.
 
 Week10
+
 This week, I start my final project and make the first demo for it. In this week, I learned how to detect the faces in the picture user upload. 
 
 My final project is an app which can add glitch effects on the face in the image and makes a 3d model based on the edited image. When people open this app, they should upload an image which has only one face on it or take a photo instantly. After detect the face sucessfully, they can add different effects on it, the ideal result is the effect only influences the face part in the photo. After finishing edition, they can choose to save the edited image or produce the 3d model based on the photo.
