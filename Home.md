@@ -15,7 +15,7 @@ Welcome to the content-2025-09 wiki!
 - 05‐rvbylee -- [Title of homework](your repo link)
 - 06‐Lizzzz56 -- [Dreamscape](https://github.com/Lkxxxxin56/molab-2025-09-lizzzz/tree/main/Dreamscape)
 - 07‐aninaninnannin -- [Title of homework](your repo link)
-- 08‐NekoHime -- [Title of homework](your repo link)
+- 08‐NekoHime -- [final proposal](https://github.com/molab-itp/content-2025-09/wiki/08%E2%80%90NekoHime)
 - 09‐Ss -- [Week10](https://github.com/ys5164-sophia/molab-2025-09-Ss/tree/main/Week10/drawing)
 - 10‐jerry -- [Week10](https://github.com/jerryisjenny/molab-2025-09-jerry/tree/main/Week10/finaldemo1)
 - 11‐AC -- [week10](https://github.com/annac777/molab-2025-09-AC/tree/main/week10)
