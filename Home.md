@@ -1,6 +1,6 @@
 Welcome to the content-2025-09 wiki!
 
-## Week 09 Homework
+## Week 10 Homework
 
 - enter required links below
 - [details](https://github.com/molab-itp/content-2025-09/blob/main/weeks/10_multi.md#homework-week10)
