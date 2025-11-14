@@ -13,7 +13,7 @@ Welcome to the content-2025-09 wiki!
 - 03‐maiigg -- [Title of homework](your repo link)
 - 04‐audrrrrrrrey -- [Title of homework](your repo link)
 - 05‐rvbylee -- [Title of homework](your repo link)
-- 06‐Lizzzz56 -- [Title of homework](your repo link)
+- 06‐Lizzzz56 -- [Dreamscape](https://github.com/Lkxxxxin56/molab-2025-09-lizzzz/tree/main/Dreamscape)
 - 07‐aninaninnannin -- [Title of homework](your repo link)
 - 08‐NekoHime -- [Title of homework](your repo link)
 - 09‐Ss -- [Title of homework](your repo link)
