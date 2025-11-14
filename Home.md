@@ -9,8 +9,8 @@ Welcome to the content-2025-09 wiki!
 
 - nickname -- [Title of homework](Link to your homework repo molab-2025-09-nickname/week10)
 - 01‐oleks4ndr -- [Connectly](https://github.com/oleks4ndr/connectly-ios)
-- 02‐wynner -- [focued more on planning, here is the start](https://github.com/anna-wynn/Final-Project-Repo-Molab/tree/main/Mindmeld)
-- 03‐maiigg -- [No coding, planning and gathering what I need](https://github.com/maiigg/molab-2025-09-maiigg/tree/main/week10/PersonalArchiveMaiG)
+- 02‐wynner -- [week10](https://github.com/anna-wynn/Final-Project-Repo-Molab/tree/main/Mindmeld)
+- 03‐maiigg -- [focued more on planning, here is the start](https://github.com/maiigg/molab-2025-09-maiigg/tree/main/week10/PersonalArchiveMaiG)
 - 04‐audrrrrrrrey -- [week 10: haptics](https://github.com/audrrrrrrrey/molab-2025-09-audrrrrrrrey/tree/main/week%2010)
 - 05‐rvbylee -- [Title of homework](your repo link)
 - 06‐Lizzzz56 -- [Dreamscape](https://github.com/Lkxxxxin56/molab-2025-09-lizzzz/tree/main/Dreamscape)
