@@ -51,3 +51,6 @@ Still stuck
 
 Week 9
 I go through the whole tutorial and follow the instructions on it, but it still makes me a little bit confused. I think I should spend more time to totally understand it, and I don't know why even i follow each step and promise the code are same, it still can not run.
+
+Week10
+This week, I start my final project and make the first demo for it. In this week, I learned how to detect the faces in the picture user upload. And here is my plan for my final project: 1. Nov14-Nov21: Start to learn the code of make 3d model from image and try to find the minimum number of photos it needs. And also finish the glitch filter part(include allow user take photo instantly). 2. Nov21-Nov26: Keep learning on making 3d model from image cause I think it will take me a lot of time. 3. Nov26-Dec05: Combine all the parts together. If time is enough, maybe make an easy animation at the start of the app?
