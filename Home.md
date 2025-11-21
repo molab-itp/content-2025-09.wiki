@@ -11,7 +11,7 @@ Welcome to the content-2025-09 wiki!
 - 01‐oleks4ndr -- [Title of homework](your repo link)
 - 02‐wynner -- [Title of homework](your repo link)
 - 03‐maiigg -- [read week 11 to read my progress](https://github.com/maiigg/molab-2025-09-maiigg/tree/main/week10/PersonalArchiveMaiG)
-- 04‐audrrrrrrrey -- [Title of homework](your repo link)
+- 04‐audrrrrrrrey -- [11 gestures and haptics combined](https://github.com/audrrrrrrrey/molab-2025-09-audrrrrrrrey/tree/main/week%2010%2C%2011)
 - 05‐rvbylee -- [Title of homework](your repo link)
 - 06‐Lizzzz56 -- [Title of homework](your repo link)
 - 07‐aninaninnannin -- [Title of homework](your repo link)
