@@ -21,7 +21,23 @@ day 7 documentation: -> to return things that part for me is like totally unlear
 
 week2 assignment documentation
 
+day 8 documentation: I learned that functions can have default values for parameters, and some functions can throw errors so you must use do, try, and catch. In checkpoint 4 I wrote a function to find the integer square root and throw errors for bad input.
+
+day 9 documentation: Closures are like small anonymous functions, and you can pass them into other functions such as map, filter, and sorted. In checkpoint 5 I used closures to filter, sort, and print “lucky numbers.”
+
+day 10 documentation: Structs can have computed properties that calculate values on the fly, and property observers like didSet to react when values change. This made my custom types feel more “smart” instead of just data.
+
+day 11 documentation: Access control (private, private(set)) lets me hide data so only certain code can change it, and static properties belong to the type itself. In checkpoint 6 I built a car struct that safely changes gears.
+
+day 12 documentation: Classes are reference types, and they support inheritance so one class can build on another and override methods. Checkpoint 7 helped me practice making a base class and a few subclasses.
+
+day 13 documentation: Protocols are like rules that types must follow, and extensions let me add new methods to existing types. In checkpoint 8 I made a building protocol and several types that conform to it.
+
+day 14 documentation: Optionals can be nil, and I used if let, guard let, and the ?? operator to unwrap them safely and give default values. Checkpoint 9 was about safely handling an optional array and returning a random number.
+
 week3 assignment documentation
+
+For this Week 3 assignment I created a generative “10-print” style pattern using SwiftUI. The app draws a 32×32 grid, and each cell randomly chooses between two diagonal lines, with the stroke color also chosen randomly from a small palette. I used @State properties to store the tile directions and colors, and a GeometryReader to calculate each cell’s size based on the available space, so the design always fits inside a square canvas. There is a Randomize button that regenerates the entire pattern, plus a Slider that adjusts the line width in real time, which helped me practice binding UI controls to state. Overall, this project taught me how to combine nested ForEach loops, Path, and random values to build a simple generative art system in SwiftUI.
 
 week4 assignment documentation
 
