@@ -37,3 +37,6 @@ This week, I adapted the CaptureRecorder demo project to create my own filters. 
 
 ## Week10
 [Final Project Proposal](https://github.com/stellacwx/molab-2025-09-stellacwx/blob/main/Week10/FinalProjectProposal.md)
+
+## Week11
+[Final App Progress Documentation](https://github.com/stellacwx/molab-2025-09-stellacwx/blob/main/Week11/ProgressDocumentation.md)
