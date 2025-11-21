@@ -59,3 +59,7 @@ This week, I start my final project and make the first demo for it. In this week
 My final project is an app which can add glitch effects on the face in the image and makes a 3d model based on the edited image. When people open this app, they should upload an image which has only one face on it or take a photo instantly. After detect the face sucessfully, they can add different effects on it, the ideal result is the effect only influences the face part in the photo. After finishing edition, they can choose to save the edited image or produce the 3d model based on the photo.
 
 And here is my plan for my final project: 1. Nov 14-Nov 21: Start to learn the code of make 3d model from image and try to find the minimum number of photos it needs. And also finish the glitch filter part(include allow user take photo instantly). 2. Nov 21-Nov 26: Keep learning on making 3d model from image cause I think it will take me a lot of time. 3. Nov 26-Dec 05: Combine all the parts together. If time is enough, maybe make an easy animation at the start of the app?
+
+Week11
+
+This week I finished the edition part. I asked claude to help me to write the code of detecting the face area and accurately change the size of sense organs. Rightnow, I need more time to understand it and there are some details of the code needed be adjusted. Anyway, next week I still need to work on the generate 3d model stuff.
