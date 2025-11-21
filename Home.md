@@ -36,7 +36,7 @@ Welcome to the content-2025-09 wiki!
 - 02‐wynner -- [week10](https://github.com/anna-wynn/Final-Project-Repo-Molab/tree/main/Mindmeld)
 - 03‐maiigg -- [focued more on planning, here is the start](https://github.com/maiigg/molab-2025-09-maiigg/tree/main/week10/PersonalArchiveMaiG)
 - 04‐audrrrrrrrey -- [week 10: haptics](https://github.com/audrrrrrrrey/molab-2025-09-audrrrrrrrey/tree/main/week%2010)
-- 05‐rvbylee -- [Title of homework](your repo link)
+- 05‐rvbylee -- [Week 10](https://www.notion.so/Week-10-Project-Plan-2b2afa27474180e58689e68ef1316fe1?source=copy_link)
 - 06‐Lizzzz56 -- [Dreamscape](https://github.com/Lkxxxxin56/molab-2025-09-lizzzz/tree/main/Dreamscape)
 - 07‐aninaninnannin -- [Title of homework](your repo link)
 - 08‐NekoHime -- [final proposal](https://github.com/molab-itp/content-2025-09/wiki/08%E2%80%90NekoHime)
