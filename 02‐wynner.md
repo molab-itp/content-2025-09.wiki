@@ -189,5 +189,18 @@ Currently, MindMeld is in its draft and prototype phase. Most key features have 
 
 The roadmap for the project has several enhancements envisioned for the phases of work to come. Immediately, goals include stabilizing the build, improving data model recognition, testing across iOS devices, and general code clean-up. Short-term improvements include on-device transcription and a CoreML-based emotion classifier for improved privacy and offline processing, advanced mood flower visualizations, and increased data export options. Medium-term plans include upgrading the user experience with reminders, deeper analytics, and personalization features, while longer-term ambitions revolve around security, optimizing performance, overall testing, and preparation for App Store release. Longer-term, MindMeld will evolve into a fully privacy-focused, on-device emotional wellness companion that meets Apple's standards for privacy and local data processing.
 
+----------------------------------------------------------------------
+
+Week 12
+-------
+
+Current Implementation and Updates:
+MindEase is an iOS application built in SwiftUI, allowing users to track emotional patterns via their voice and text input. The app uses Firebase Authentication and Firestore for user accounts and cloud storage, enabling secure, per-user mood logging. For transcription, AssemblyAI Universal replaces OpenAI Whisper with a free tier of 5 hours/month and reliable accuracy. Emotion classification uses the Hugging Face Inference API; the used model, j-hartmann/emotion-english-distilroberta-base, is mapped to 11 categories: Happy, Sad, Tired, Scared, Angry, Nervous, Shy, Excited, Bored, Worried, Sick. This mapping is done client-side through keyword matching and API results. The architecture includes services for authentication, audio recording, transcription, emotion analysis, and Firestore operations, among others. SwiftUI views include Login, SignUp, Home, History, and a custom MoodFlowerVisualization component that maps emotions to colors and sizes derived from confidence scores.
+
+Future Plans and Challenges:
+Other plans for future work are the inclusion of weekly and monthly trend visualizations, further refinement of emotion mapping to increase accuracy, supporting offline mode with local caching, and further exploring on-device transcription to reduce API costs. Challenges that arose during the development process involved initialization order with Firebase, limitations of property wrappers in Swift, and various configuration woes regarding file naming or missing imports. Solutions involved restructuring the initialization, using @StateObject, paying attention to proper naming of files, and adding necessary imports. This concluded, the app is functional, with a great starting foundation to expand from for possible future features.
+
+
+
 
 
