@@ -12,7 +12,7 @@ Welcome to the content-2025-09 wiki!
 - 02‐wynner -- [update](https://github.com/anna-wynn/molab-2025-09-wynner/tree/main/Finalll/Finalll)
 - 03‐maiigg -- [read week 11 to read my progress](https://github.com/maiigg/molab-2025-09-maiigg/tree/main/week10/PersonalArchiveMaiG)
 - 04‐audrrrrrrrey -- [11 gestures and haptics combined](https://github.com/audrrrrrrrey/molab-2025-09-audrrrrrrrey/tree/main/week%2010%2C%2011)
-- 05‐rvbylee -- [Title of homework](https://github.com/rvbylee/molab-2025-09-rvbylee/tree/main/Scriblit)
+- 05‐rvbylee -- [Week 11](https://github.com/rvbylee/molab-2025-09-rvbylee/tree/main/Scriblit)
 - 06‐Lizzzz56 -- [Dreamscape](https://github.com/Lkxxxxin56/molab-2025-09-lizzzz/tree/main/Dreamscape)
 - 07‐aninaninnannin -- [songlist demo](https://github.com/aninaninnannin/molab-2025-09-aninaninnannin/tree/main/week11)
 - 08‐NekoHime -- [CatEarFilter](https://github.com/SamMao0125/molab-2025-09-nekohime/tree/main/Week-FinalProject)
