@@ -49,6 +49,9 @@ In this assignment I built a Star Citizen ship hangar app that displays a curate
 
 week10 assignment documentation
 
+Project Proposal – NetEase to Spotify Playlist Converter App
+
+For this project, I propose to build an iOS app in Swift that helps users transfer their music playlists from NetEase Cloud Music to Spotify. The goal is to reduce the friction of switching platforms by automating the process of recreating playlists, instead of manually searching and adding songs one by one. In the app, the user will provide a NetEase playlist (for example via a playlist link, ID, or exported data), and the app will parse the song metadata (title, artist, album). Then, using the Spotify Web API, the app will search for the closest matching tracks on Spotify and create or update a playlist in the user’s Spotify account. The interface will focus on a simple, step-by-step flow with clear status feedback (e.g., progress, matched vs. missing songs, error messages). On the technical side, this project will let me practice working with REST APIs, OAuth authentication for Spotify, JSON parsing, asynchronous network requests, and basic data modeling in Swift. I also plan to document limitations clearly (for example, some songs may not exist on Spotify and audio files themselves are not transferred) and to ensure the app is used only with the official APIs and within platform terms of service
 
 week11 assignment documentation
 
