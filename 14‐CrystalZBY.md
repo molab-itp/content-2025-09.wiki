@@ -25,10 +25,13 @@
 ### 11/14
 * finish one preset self-care journal flow
 * Understand JSON
-### 11/21
+### [11/21](https://github.com/CrystalZBY/MoLab-202509-CrystalZBY/tree/Week-11/Final%20Project/Noted)
 * Finish all preset self-care journal flows
 * Try customize selects
 * Start data visualization
+
+* finished updated JSON with all entries
+
 ### 11/26
 * finish customize selects
 * Work on data visualization
