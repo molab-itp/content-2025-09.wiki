@@ -87,5 +87,13 @@
 * Week 11 - Construction of the Base aka creating the tabs, a gallery system for each listing's images AND for all the listings
 * Week 12 - the base search system (based on on filter), makes sure everything works - week 12 and 13 will probably take most of the time 
 * Week 13 - more complex search system (add more slowly and surely)
-* Week 14 - finishing touches, aesthetic stuff like colours,shapes, title page, smooth-running buttons/running filter, etc. 
+* Week 14 - finishing touches, aesthetic stuff like colours,shapes, title page, smooth-running buttons/running filter, etc.
+
+## Week 11 
+* 1.5 Hours on attempting to connect my very own JSON file, had to rely on chatgpt for a debugging that had to make custom UUID in case it was empty and a custom decoder, link is in my Xcode file! Took awhile to finally connect it but it happened 
+* 4 hours on finishing my tasks for week 11: the archive gallery tab, making the format of each listing item the way I wanted it to, and in accordance with my JSON info/file  
+* Utilized the base of ImageEditJSON, built off of it based on my homeworks and new implementations to satisfy what I wanted to get done 
+* Overall, feel in a very solid space to prepare to start the search system next week! 
+<img width="328" height="683" alt="Screenshot 2025-11-21 at 0 20 25" src="https://github.com/user-attachments/assets/84cdce24-d7c3-41a1-965d-96917d8a2228" />
+
 
