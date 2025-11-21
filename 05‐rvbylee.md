@@ -37,7 +37,8 @@ This week, I created an app that extracts and displays the dominant colors from 
 I built a simple photo manipulation app that lets you pick an image, tweak saturation, and apply basic filters (Sepia, Noir, Vignette), then save the result. For selection a small Core Image pipeline (CIColorControls and optional filter), and a single render pass with CIContext to produce both a SwiftUI Image (for display) and a UIImage (for saving). The UI stayed intentionally minimal a segmented control for filters, sliders for parameters. The hardest part was managing state so edits updated smoothly but once I separated the original image from the processed one, it worked!
 
 ## Week09
-[Week09 Homework]()  
+[Week09 Homework](https://www.notion.so/Final-Project-Proposal-2b2afa27474180d48706d5119673ac11?source=copy_link)  
+So basically I’m turning my Scriblit website into a phone app. The original Scriblit was just a silly web thing I made where every day there’s a random funny prompt (like “grandma at a rave” or “fish in a suit”), and people upload their little drawings. I built that one with Node/Express/EJS, and it worked, but it always felt like a drawing project should live on a device where you can actually draw. With your hands. Or a pencil. Not just upload a PNG like homework.
 
 ## Week10 
 [Week10 Homework]()
