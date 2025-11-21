@@ -34,6 +34,7 @@ This week, I adapted the CaptureRecorder demo project to create my own filters. 
 
 ## Week09
 [Week09 Homework Comments](https://github.com/stellacwx/molab-2025-09-stellacwx/blob/main/Week09/Week09_HomeworkComments.md)
+This week, I learned how to use Firebase using the FireCards tutorial. I also started thinking about ideas for my final project for the semester.
 
 ## Week10
 [Final Project Proposal](https://github.com/stellacwx/molab-2025-09-stellacwx/blob/main/Week10/FinalProjectProposal.md)
