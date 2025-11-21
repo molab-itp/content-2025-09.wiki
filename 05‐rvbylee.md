@@ -41,3 +41,7 @@ I built a simple photo manipulation app that lets you pick an image, tweak satur
 
 ## Week10 
 [Week10 Homework]()
+
+## Week11 
+[Week11 Homework](https://github.com/rvbylee/molab-2025-09-rvbylee/tree/main/Scriblit)
+I learned PKCanvasView and how it lives in the UIKit. And because swift doesnt have a native drawing surface yet, I had to create a bridge through UIViwRepresentable. I also built a small data model ScribEntry which contains all of my prompts. 
