@@ -86,7 +86,7 @@
 ### Working Timeline 
 * Week 11 - Construction of the Base aka creating the tabs, a gallery system for each listing's images AND for all the listings
 * Week 12 - the base search system (based on on filter), makes sure everything works - week 12 and 13 will probably take most of the time 
-* Week 13 - more complex search system (add more slowly and surely)
+* Week 13 - Adding New Items, dealing with the JSON format, and image issues
 * Week 14 - finishing touches, aesthetic stuff like colours,shapes, title page, smooth-running buttons/running filter, etc.
 
 ## Week 11 
