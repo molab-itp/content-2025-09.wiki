@@ -16,7 +16,7 @@ Welcome to the content-2025-09 wiki!
 - 06‐Lizzzz56 -- [Title of homework](your repo link)
 - 07‐aninaninnannin -- [Title of homework](your repo link)
 - 08‐NekoHime -- [Title of homework](your repo link)
-- 09‐Ss -- [Title of homework](your repo link)
+- 09‐Ss -- [Week12](https://github.com/ys5164-sophia/molab-2025-09-Ss/tree/main/Week12/MoodColorMusic_2)
 - 10‐jerry -- [Title of homework](your repo link)
 - 11‐AC -- [week12](https://github.com/annac777/molab-2025-09-AC/tree/main/week11)
 - 12‐stellacwx -- [Title of homework](your repo link)
