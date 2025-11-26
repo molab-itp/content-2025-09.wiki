@@ -96,4 +96,8 @@
 * Overall, feel in a very solid space to prepare to start the search system next week! 
 <img width="328" height="683" alt="Screenshot 2025-11-21 at 0 20 25" src="https://github.com/user-attachments/assets/84cdce24-d7c3-41a1-965d-96917d8a2228" />
 
+## Week 12 
+* Created my search tab - 4 hours of work 
+* separated date/decade search where decades are done in pickers, and everything else is in the Textfield which is basically a search bar which uses a string variable query to read user input
+* spent around an hour cleaning small things up, like details in item information, making the search bar tab clean and more professional-looking
 
