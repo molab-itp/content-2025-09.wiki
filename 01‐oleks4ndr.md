@@ -1,10 +1,17 @@
 - [repo](https://github.com/oleks4ndr/molab-2025-09-oleks4ndr)
 # Weekly Updates
 
+## Week11
+- **Progress**: This week I worked on implementing the user connection flow and backend logic. At first, I thought I would have to use cloud functions to allow for real time syncing, but as I worked to implement this, I realized that I could use Firestore directly to update connection related field. Then for the realtime implementation, I learned about Firestore's snapshot listeners which did exactly what I needed [source](https://firebase.google.com/docs/firestore/query-data/listen#swift). Now, two users are able to connect and their accounts will be synced in real-time.
+
+- **Problems**: No major problems apart from debugging and struggling before learning about being able to add a listener. I'll have to look back later at the listener logic to determine if I will need to keep it active after the connection/authorization state of the app to save memory/bandwidth on the cloud db.
+
+- **Plans**: See my plans in the final project [README](https://github.com/oleks4ndr/connectly-ios).
+
 ## Week10
 - **Progress**: This week I focused on implementing the next step of my final project, which is the user profile creation. Thankfully, after lots of tutorials, documentation, and eventually giving up my financial info to google I was able to set up a working run of my app where users can authenticate and upload a profile picture to Firebase Storage.
 
-- **Problems**: Having already implemented authentication with Firebase, working with Firebase storage was pretty similar. However, I found it challenging to implement the view model for the profile page because I had to figure out how to compress the images to be under 1MB so I don't get charged and the whole concurrency model in Swift is still a bit fuzzy but I'm starting to figure it out more. I used Claude's Sonnet 4.5 model for helping me understand how to structure the flow of the app components and it did an amazing job explaining to me in detail how each component should work with each other what what I would need to implement to make it work. 
+- **Problems**: Having already implemented authentication with Firebase, working with Firebase storage was pretty similar. However, I found it challenging to implement the view model for the profile page because I had to figure out how to compress the images to be under 1MB so I don't get charged and the whole concurrency model in Swift is still a bit fuzzy but I'm starting to figure it out more. I used Anthropic's Claude Sonnet 4.5 model for helping me understand how to structure the flow of the app components and it did an amazing job explaining to me in detail how each component should work with each other what what I would need to implement to make it work. 
 
 - **Plans**: See my plans in the final project [README](https://github.com/oleks4ndr/connectly-ios).
 
