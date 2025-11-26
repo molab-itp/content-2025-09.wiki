@@ -1,6 +1,15 @@
 - [repo](https://github.com/oleks4ndr/molab-2025-09-oleks4ndr)
 # Weekly Updates
 
+## Week12:
+- **Progress**: Since this week has been cut short, I focused on optimizing a few workflows and start organizing the main tabs within the application. Added optimization in the form of caching the user profile pictures locally and only checking if the URL to the photo changed. This will help improve load times, and will also be very useful for later features (photo memory collections, photo updates, etc). As of now, I will first work to finish the general UI and UX on the main tabs before starting to work on the modules and logic for sharing and storing notes, photos, etc.
+
+- **Problems**: When considering how to implement a local cache for large files (photos), I was at first unsure what would be the best implementation for this. Nonetheless, I ended up using FileManager from Apple's Foundation ([documentation](https://developer.apple.com/documentation/Foundation/FileManager)). Since the documentation was lengthy and a big hard to get through, I had ChatGPT summarize the main methods and functions I'd need to implement an image cache service to use in my app.
+
+- **Plans**: See my plans in the final project [README](https://github.com/oleks4ndr/connectly-ios).
+
+
+
 ## Week11
 - **Progress**: This week I worked on implementing the user connection flow and backend logic. At first, I thought I would have to use cloud functions to allow for real time syncing, but as I worked to implement this, I realized that I could use Firestore directly to update connection related field. Then for the realtime implementation, I learned about Firestore's snapshot listeners which did exactly what I needed [source](https://firebase.google.com/docs/firestore/query-data/listen#swift). Now, two users are able to connect and their accounts will be synced in real-time.
 
