@@ -100,4 +100,5 @@
 * Created my search tab - 4 hours of work 
 * separated date/decade search where decades are done in pickers, and everything else is in the Textfield which is basically a search bar which uses a string variable query to read user input
 * spent around an hour cleaning small things up, like details in item information, making the search bar tab clean and more professional-looking
+<img width="347" height="726" alt="Screenshot 2025-12-03 at 13 17 29" src="https://github.com/user-attachments/assets/2c5a1009-0709-4978-a9b6-83ef738eb277" />
 
