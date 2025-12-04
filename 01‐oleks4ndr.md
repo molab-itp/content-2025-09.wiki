@@ -1,6 +1,15 @@
 - [repo](https://github.com/oleks4ndr/molab-2025-09-oleks4ndr)
 # Weekly Updates
 
+## Week13
+
+- **Progress**: This week I have made significant progress working on the Connectly application and finally have a working 'alpha' version of the application.
+
+- **Problems**:
+
+- **Plans**: 
+
+
 ## Week12
 - **Progress**: Since this week has been cut short, I focused on optimizing a few workflows and start organizing the main tabs within the application. Added optimization in the form of caching the user profile pictures locally and only checking if the URL to the photo changed. This will help improve load times, and will also be very useful for later features (photo memory collections, photo updates, etc). As of now, I will first work to finish the general UI and UX on the main tabs before starting to work on the modules and logic for sharing and storing notes, photos, etc.
 
