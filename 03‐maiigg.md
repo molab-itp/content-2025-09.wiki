@@ -102,3 +102,8 @@
 * spent around an hour cleaning small things up, like details in item information, making the search bar tab clean and more professional-looking
 <img width="347" height="726" alt="Screenshot 2025-12-03 at 13 17 29" src="https://github.com/user-attachments/assets/2c5a1009-0709-4978-a9b6-83ef738eb277" />
 
+
+## Week 13 
+
+* What I would Add: stuff for ignoring extra accents for letters would be nice, adding an update
+
