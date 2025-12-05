@@ -41,3 +41,9 @@ This week, I learned how to use Firebase using the FireCards tutorial. I also st
 
 ## Week11
 [Final App Progress Documentation](https://github.com/stellacwx/molab-2025-09-stellacwx/blob/main/Week11/ProgressDocumentation.md)
+
+## Week12
+[Final App Progress Documentation](https://github.com/stellacwx/Savored/blob/main/ProgressDocumentation.md)
+
+## Week13
+[Final App Progress Documentation](https://github.com/stellacwx/Savored/blob/main/ProgressDocumentation.md)
