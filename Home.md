@@ -33,7 +33,7 @@ Welcome to the content-2025-09 wiki!
 
 - nickname -- [Title of homework](Link to your homework repo molab-2025-09-nickname/week12)
 - 01‐oleks4ndr -- [Connectly](https://github.com/oleks4ndr/connectly-ios)
-- 02‐wynner -- [Title of homework](your repo link)
+- 02‐wynner -- [update](https://github.com/anna-wynn/molab-2025-09-wynner/tree/main/Finalll)
 - 03‐maiigg -- [week 12](https://github.com/maiigg/molab-2025-09-maiigg/tree/main/week10/PersonalArchiveMaiG)
 - 04‐audrrrrrrrey -- [12 bubble bounce in progress](https://github.com/audrrrrrrrey/molab-2025-09-audrrrrrrrey/tree/main/week%2010%2C%2011%2C%2013)
 - 05‐rvbylee -- [Scriblit](https://github.com/rvbylee/molab-2025-09-rvbylee/tree/main/Scriblit/Scriblit)
@@ -105,7 +105,7 @@ Welcome to the content-2025-09 wiki!
 
 - nickname -- [Title of homework](Link to your homework repo molab-2025-09-nickname/week09)
 - 01‐oleks4ndr -- [Final Project Start (private repo)](https://github.com/oleks4ndr/connectly-ios)
-- 02‐wynner -- [Title of homework](your repo link)
+- 02‐wynner -- [update](https://github.com/anna-wynn/molab-2025-09-wynner/tree/main/Finalll)
 - 03‐maiigg -- [MakeItSo Attempt - not working bc of firebase](https://github.com/maiigg/molab-2025-09-maiigg/tree/main/week9)
 - 04‐audrrrrrrrey -- [week 9: attempt at hand pose detection](https://github.com/audrrrrrrrey/molab-2025-09-audrrrrrrrey/tree/main/week%207%2C%208%2C%209/07%20photo%20manipulation%20and%20arkit)
 - 05‐rvbylee -- [Title of homework](your repo link)
