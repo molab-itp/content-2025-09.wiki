@@ -9,7 +9,7 @@ Welcome to the content-2025-09 wiki!
 
 - nickname -- [Title of homework](Link to your homework repo molab-2025-09-nickname/week13)
 - 01‐oleks4ndr -- [Connectly v1.0](https://github.com/oleks4ndr/connectly-ios)
-- 02‐wynner -- [Title of homework](your repo link)
+- 02‐wynner -- [Final-MindEase](https://github.com/anna-wynn/molab-2025-09-wynner/tree/main/Finalll)
 - 03‐maiigg -- [Personal Archive](https://github.com/maiigg/molab-2025-09-maiigg/tree/main/week10/PersonalArchiveMaiG)
 - 04‐audrrrrrrrey -- [bubble bounce](https://github.com/audrrrrrrrey/molab-2025-09-audrrrrrrrey/tree/main/week%2010%2C%2011%2C%2013) and [final presentation](https://docs.google.com/presentation/d/1CxXbt6QWNKRMOHlDRarmoG9kF_edGpcAqLWa6ODPnB8/edit?usp=sharing)
 - 05‐rvbylee -- [Scriblit Final](https://github.com/rvbylee/molab-2025-09-rvbylee/tree/main/Scriblit/Scriblit) and(https://docs.google.com/presentation/d/1caAoRyYZeKC0WFFygBa9YaXEEY2md7Au9Wfsw5JjzHM/edit?usp=sharing)
