@@ -13,7 +13,7 @@ Welcome to the content-2025-09 wiki!
 - 03‐maiigg -- [week 12](https://github.com/maiigg/molab-2025-09-maiigg/tree/main/week10/PersonalArchiveMaiG)
 - 04‐audrrrrrrrey -- [Title of homework](your repo link)
 - 05‐rvbylee -- [Title of homework](your repo link)
-- 06‐Lizzzz56 -- [Title of homework](your repo link)
+- 06‐Lizzzz56 -- [Dreamscape App](your repo link)
 - 07‐aninaninnannin -- [Title of homework](your repo link)
 - 08‐NekoHime -- [Title of homework](your repo link)
 - 09‐Ss -- [Week12](https://github.com/ys5164-sophia/molab-2025-09-Ss/tree/main/Week12/MoodColorMusic_2)
