@@ -17,7 +17,7 @@ Welcome to the content-2025-09 wiki!
 - 07‐aninaninnannin -- [cyberpunk song player](https://github.com/aninaninnannin/molab-2025-09-aninaninnannin/tree/main/final/music%20player)
 - 08‐NekoHime -- [CatEarFilter](https://github.com/SamMao0125/molab-2025-09-nekohime/tree/main/Week-FinalProject)
 - 09‐Ss -- [Week13](https://github.com/ys5164-sophia/molab-2025-09-Ss/tree/main/Week13/MoodColorMusic_3)
-- 10‐jerry -- [FinalProject](https://github.com/jerryisjenny/molab-2025-09-jerry/tree/main/Week12/finaldemo4)
+- 10‐jerry -- [FinalProject](https://github.com/jerryisjenny/molab-2025-09-jerry/tree/main/Week12/finaldemo4) and [video](https://drive.google.com/file/d/1vkV45fjQKBu07jdArmyH4FHqr89hRy3I/view?usp=sharing)
 - 11‐AC -- [week13](https://github.com/annac777/molab-2025-09-AC/tree/main/week11)
 - 12‐stellacwx -- [Week13 Homework](https://github.com/stellacwx/Savored)
 - 13‐ymy1806 -- [Week 14 final](https://github.com/brendaayang/molab-2025-09-ymy1806/tree/main/final)
