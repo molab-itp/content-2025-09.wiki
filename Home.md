@@ -12,7 +12,7 @@ Welcome to the content-2025-09 wiki!
 - 02‐wynner -- [Final-MindEase](https://github.com/anna-wynn/molab-2025-09-wynner/tree/main/Finalll)
 - 03‐maiigg -- [Personal Archive](https://github.com/maiigg/molab-2025-09-maiigg/tree/main/week10/PersonalArchiveMaiG)
 - 04‐audrrrrrrrey -- [bubble bounce](https://github.com/audrrrrrrrey/molab-2025-09-audrrrrrrrey/tree/main/week%2010%2C%2011%2C%2013) and [final presentation](https://docs.google.com/presentation/d/1CxXbt6QWNKRMOHlDRarmoG9kF_edGpcAqLWa6ODPnB8/edit?usp=sharing)
-- 05‐rvbylee -- [Scriblit Final](https://github.com/rvbylee/molab-2025-09-rvbylee/tree/main/Scriblit/Scriblit) and [video](https://docs.google.com/presentation/d/1caAoRyYZeKC0WFFygBa9YaXEEY2md7Au9Wfsw5JjzHM/edit?usp=sharing)
+- 05‐rvbylee -- [Scriblit Final](https://github.com/rvbylee/molab-2025-09-rvbylee/tree/main/Scriblit/Scriblit) and [slides](https://docs.google.com/presentation/d/1caAoRyYZeKC0WFFygBa9YaXEEY2md7Au9Wfsw5JjzHM/edit?usp=sharing)
 - 06‐Lizzzz56 -- [Dreamscape](https://github.com/Lkxxxxin56/molab-2025-09-lizzzz/tree/main/Dreamscape)
 - 07‐aninaninnannin -- [cyberpunk song player](https://github.com/aninaninnannin/molab-2025-09-aninaninnannin/tree/main/final/music%20player)
 - 08‐NekoHime -- [CatEarFilter](https://github.com/SamMao0125/molab-2025-09-nekohime/tree/main/Week-FinalProject)
