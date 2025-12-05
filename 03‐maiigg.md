@@ -105,5 +105,10 @@
 
 ## Week 13 
 
-* What I would Add: stuff for ignoring extra accents for letters would be nice, adding an update
+* Created Add Tab - took around 4 hours 
+* on my planning, I wrote one week too extra, so I just combined the 13 and 14 and created an add item tab and tweaked all the stuff I needed to to finish up, which was around 3 hours 
+* dealt with caps/no caps in search bar, added titles as a possible thing to search
+* include reference to all sources - All of my references should be in my code comments, next to the bits of code where I used it as help or use their example
+* lessons learned - Dealing with JSON and how particular it is but also when you get it right how easy it makes things. Also, just general organization of my code and how to separate different aspects of your code to make it easier for yourself.
+* note possible next steps - Update Function/Button, ignoring extra accent marks in the SearchView, multiple photos in a slide view for each object, in general just smoother everything 
 
