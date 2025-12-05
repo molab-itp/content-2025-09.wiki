@@ -15,7 +15,7 @@ Welcome to the content-2025-09 wiki!
 - 05‐rvbylee -- [Scriblit Final](https://github.com/rvbylee/molab-2025-09-rvbylee/tree/main/Scriblit/Scriblit) and(https://docs.google.com/presentation/d/1caAoRyYZeKC0WFFygBa9YaXEEY2md7Au9Wfsw5JjzHM/edit?usp=sharing)
 - 06‐Lizzzz56 -- [Dreamscape](https://github.com/Lkxxxxin56/molab-2025-09-lizzzz/tree/main/Dreamscape)
 - 07‐aninaninnannin -- [cyberpunk song player](https://github.com/aninaninnannin/molab-2025-09-aninaninnannin/tree/main/final/music%20player)
-- 08‐NekoHime -- [Title of homework](your repo link)
+- 08‐NekoHime -- [CatEarFilter](https://github.com/SamMao0125/molab-2025-09-nekohime/tree/main/Week-FinalProject)
 - 09‐Ss -- [Week13](https://github.com/ys5164-sophia/molab-2025-09-Ss/tree/main/Week13/MoodColorMusic_3)
 - 10‐jerry -- [FinalProject](https://github.com/jerryisjenny/molab-2025-09-jerry/tree/main/Week12/finaldemo4)
 - 11‐AC -- [week13](https://github.com/annac777/molab-2025-09-AC/tree/main/week11)
