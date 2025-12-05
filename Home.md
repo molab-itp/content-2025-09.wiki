@@ -12,7 +12,7 @@ Welcome to the content-2025-09 wiki!
 - 02‐wynner -- [Title of homework](your repo link)
 - 03‐maiigg -- [week 12](https://github.com/maiigg/molab-2025-09-maiigg/tree/main/week10/PersonalArchiveMaiG)
 - 04‐audrrrrrrrey -- [Title of homework](your repo link)
-- 05‐rvbylee -- [Title of homework](your repo link)
+- 05‐rvbylee -- [Scriblit](https://github.com/rvbylee/molab-2025-09-rvbylee/tree/main/Scriblit/Scriblit)
 - 06‐Lizzzz56 -- [Dreamscape App](https://github.com/Lkxxxxin56/molab-2025-09-lizzzz/tree/main/Dreamscape)
 - 07‐aninaninnannin -- [Title of homework](your repo link)
 - 08‐NekoHime -- [Title of homework](your repo link)
