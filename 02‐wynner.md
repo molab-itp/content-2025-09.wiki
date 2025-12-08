@@ -191,7 +191,7 @@ The roadmap for the project has several enhancements envisioned for the phases o
 
 ----------------------------------------------------------------------
 
-Week 12
+Week 12/13
 -------
 
 Current Implementation and Updates:
@@ -202,7 +202,7 @@ Other plans for future work are the inclusion of weekly and monthly trend visual
 
 ----------------------------------------------------------------------
 
-Week 13
+Week 14
 -------
 
 FULL FINAL DOCUMENTATION:
