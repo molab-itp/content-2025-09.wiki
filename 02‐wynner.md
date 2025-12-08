@@ -200,6 +200,13 @@ MindEase is an iOS application built in SwiftUI, allowing users to track emotion
 Future Plans and Challenges:
 Other plans for future work are the inclusion of weekly and monthly trend visualizations, further refinement of emotion mapping to increase accuracy, supporting offline mode with local caching, and further exploring on-device transcription to reduce API costs. Challenges that arose during the development process involved initialization order with Firebase, limitations of property wrappers in Swift, and various configuration woes regarding file naming or missing imports. Solutions involved restructuring the initialization, using @StateObject, paying attention to proper naming of files, and adding necessary imports. This concluded, the app is functional, with a great starting foundation to expand from for possible future features.
 
+----------------------------------------------------------------------
+
+Week 13
+-------
+
+FULL FINAL DOCUMENTATION:
+[LINK](https://shrub-dragon-99e.notion.site/MindEase-App-Final-Product-Documentation-2c0c925271858044ac4ef7b94de71939?source=copy_link)
 
 
 
