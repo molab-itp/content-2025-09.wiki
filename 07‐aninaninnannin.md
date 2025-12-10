@@ -92,17 +92,20 @@ This project is a cyberpunk-themed music player built with SwiftUI and AVFoundat
 	•	Volume (0–1)
 	•	Reverb mix (0–1)
 	•	Distortion mix (0–1)
+
 2.2 Visual Feedback 
 	•	Tap ripple: a ring expands and fades inside the droplet on press
 	•	Breathing glow (play state): center button glows/pulses only when playing
 	•	Liquid motion: the “water surface” is a sine-wave that animates via phase shifts
 	•	Background sweep: a top-to-bottom wipe loop that continuously refreshes the scene9. 
+
 3 Possible Next Steps
 	•	Real audio-driven visuals (FFT / amplitude envelope) driving wave amplitude and glow
 	•	Presets (Clean / Neon / Overdrive) + saved settings
 	•	Import tracks from Files / Music Library + metadata display
 	•	Performance optimization for Canvas + glow layers
 	•	Accessibility improvements + haptics refinement
+
 4 References
 	•	Apple Developer Documentation — SwiftUI
 	•	Apple Developer Documentation — Canvas (SwiftUI), TimelineView (SwiftUI)
