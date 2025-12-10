@@ -99,14 +99,14 @@ This project is a cyberpunk-themed music player built with SwiftUI and AVFoundat
 	•	Liquid motion: the “water surface” is a sine-wave that animates via phase shifts
 	•	Background sweep: a top-to-bottom wipe loop that continuously refreshes the scene9. 
 
-3 Possible Next Steps
+3. Possible Next Steps
 	•	Real audio-driven visuals (FFT / amplitude envelope) driving wave amplitude and glow
 	•	Presets (Clean / Neon / Overdrive) + saved settings
 	•	Import tracks from Files / Music Library + metadata display
 	•	Performance optimization for Canvas + glow layers
 	•	Accessibility improvements + haptics refinement
 
-4 References
+4. References
 	•	Apple Developer Documentation — SwiftUI
 	•	Apple Developer Documentation — Canvas (SwiftUI), TimelineView (SwiftUI)
 	•	Apple Developer Documentation — AVFoundation: AVAudioEngine, AVAudioSession, AVAudioPlayerNode, AVAudioUnitReverb, AVAudioUnitDistortion
