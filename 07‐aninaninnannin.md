@@ -72,3 +72,42 @@ For this project, I propose to build an iOS app in Swift that helps users transf
 # week11 assignment documentation
 
 This is just a songlist demo. Having the simple function too adding songs and singer. In the future, this simple local SongList demo is intended to become a Spotify-connected playlist tool: users will be able to paste or import song lists (e.g., from Netease Cloud Music exports or plain text), have each track automatically matched to Spotify via the Web API, and then generate or update Spotify playlists in one tap, with options to review matches and handle songs that cannot be found. Also, it will having the filter feature as well.
+
+# Project Documentation — Cyberpunk Droplet Music Player
+
+Project: Cyberpunk Droplet Music Player
+Author: Graham
+Platform: iOS (SwiftUI)
+
+1. Project Overview
+
+This project is a cyberpunk-themed music player built with SwiftUI and AVFoundation. The goal is to turn a standard player into a material-feeling interface: neon glass droplets, liquid-like sliders, a wave seek bar, and a procedural background “wipe/sweep” animation.
+
+2. User Experience & Interaction Design
+
+2.1 Controls
+	•	Prev / Play–Pause / Next: droplet-shaped icon buttons
+	•	Seek Bar: custom wave-shaped progress bar with drag-to-seek
+	•	Droplet Sliders:
+	•	Volume (0–1)
+	•	Reverb mix (0–1)
+	•	Distortion mix (0–1)
+2.2 Visual Feedback 
+	•	Tap ripple: a ring expands and fades inside the droplet on press
+	•	Breathing glow (play state): center button glows/pulses only when playing
+	•	Liquid motion: the “water surface” is a sine-wave that animates via phase shifts
+	•	Background sweep: a top-to-bottom wipe loop that continuously refreshes the scene9. 
+3 Possible Next Steps
+	•	Real audio-driven visuals (FFT / amplitude envelope) driving wave amplitude and glow
+	•	Presets (Clean / Neon / Overdrive) + saved settings
+	•	Import tracks from Files / Music Library + metadata display
+	•	Performance optimization for Canvas + glow layers
+	•	Accessibility improvements + haptics refinement
+4 References
+	•	Apple Developer Documentation — SwiftUI
+	•	Apple Developer Documentation — Canvas (SwiftUI), TimelineView (SwiftUI)
+	•	Apple Developer Documentation — AVFoundation: AVAudioEngine, AVAudioSession, AVAudioPlayerNode, AVAudioUnitReverb, AVAudioUnitDistortion
+	•	Apple SF Symbols — system icons used in UI
+	•	Visual inspiration — Cyberpunk: Edgerunners (Studio Trigger, 2022) (visual reference only)
+	•	chatgpt
+
